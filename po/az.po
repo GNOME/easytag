@@ -1,0 +1,4219 @@
+# Azerbaijani translation for easytag.
+# Copyright (C) 2026 easytag's COPYRIGHT HOLDER
+# This file is distributed under the same license as the easytag package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+# Ramal Rahimov <jhonaluman@gmail.com>, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: easytag master\n"
+"Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/easytag/issues/\n"
+"POT-Creation-Date: 2026-01-26 19:34+0000\n"
+"PO-Revision-Date: 2026-12-26 19:48+0300\n"
+"Last-Translator: Ramal Rahimov <jhonaluman@gmail.com>\n"
+"Language-Team: Azerbaijan Linux Community <https://azelinux.com>\n"
+"Language: az\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. Name and summary taken from the desktop file.
+#: ../data/org.gnome.EasyTAG.appdata.xml.in.h:2 ../data/org.gnome.EasyTAG.desktop.in.h:1
+msgid "EasyTAG"
+msgstr "EasyTAG"
+
+#: ../data/org.gnome.EasyTAG.appdata.xml.in.h:3 ../data/org.gnome.EasyTAG.desktop.in.h:3
+msgid "Edit audio file metadata"
+msgstr "Səs fayllarının metaverilənlərini redaktə edin"
+
+#: ../data/org.gnome.EasyTAG.appdata.xml.in.h:4
+msgid "View and edit tags for MP3, MP2, MP4/AAC, FLAC, Ogg Opus, Ogg Speex, Ogg Vorbis, MusePack, Monkey's Audio and WavPack files."
+msgstr "MP3, MP2, MP4/AAC, FLAC, Ogg Opus, Ogg Speex, Ogg Vorbis, MusePack, Monkey's Audio və WavPack fayllarının teqlərinə baxın və onları redaktə edin."
+
+#: ../data/org.gnome.EasyTAG.appdata.xml.in.h:5
+msgid "Look up albums in online databases, bulk edit tags, create playlists and rename a collection of files."
+msgstr "Albomları onlayn verilənlər bazalarında axtarın, teqləri toplu redaktə edin, pleylistlər yaradın və fayl kolleksiyasının adlarını dəyişin."
+
+#: ../data/org.gnome.EasyTAG.appdata.xml.in.h:6
+msgid "A simple and nice GTK+ interface makes tagging easier under GNU/Linux and Windows."
+msgstr "Sadə və rahat GTK+ interfeysi GNU/Linux və Windows-da teq qoymağı asanlaşdırır."
+
+#: ../data/org.gnome.EasyTAG.desktop.in.h:2
+msgid "Audio File Metadata Editor"
+msgstr "Səs faylı metaverilənləri redaktoru"
+
+#. Translators: Search terms to find this application. Do NOT translate or localize the semicolons! The list MUST also end with a semicolon!
+#: ../data/org.gnome.EasyTAG.desktop.in.h:5
+msgid "mp3;tag;audio;music;"
+msgstr "mp3;teq;səs;musiqi;tag;audio;music;"
+
+#: ../data/easytag-nautilus.metainfo.xml.in.h:1 ../nautilus-extension/nautilus-easytag.c:247
+msgid "Open with EasyTAG"
+msgstr "EasyTAG ilə aç"
+
+#: ../data/easytag-nautilus.metainfo.xml.in.h:2
+msgid "Open directories and audio files with EasyTAG using the context menu"
+msgstr "Kontekst menyusundan istifadə edib kataloqları və səs fayllarını EasyTAG ilə açın"
+
+#: ../data/browser.ui.h:1
+msgid "Choose a directory to show in the browser"
+msgstr "Bələdçidə göstəriləcək kataloqu seçin"
+
+#: ../data/browser.ui.h:2 ../data/browser_dialogs.ui.h:4 ../src/browser.c:3835 ../src/tag_area.c:1524
+msgid "_Open"
+msgstr "_Aç"
+
+#: ../data/browser.ui.h:3 ../src/application.c:131
+msgid "Select a directory to browse"
+msgstr "Baxılacaq kataloqu seçin"
+
+#. Translators: No files, as in "0 files".
+#: ../data/browser.ui.h:4 ../src/easytag.c:978
+msgid "No files"
+msgstr "Fayl yoxdur"
+
+#: ../data/browser.ui.h:5 ../data/cddb_dialog.ui.h:12 ../data/preferences_dialog.ui.h:63 ../data/scan_dialog.ui.h:58 ../data/search_dialog.ui.h:14
+msgid "Artist"
+msgstr "İfaçı"
+
+#: ../data/browser.ui.h:6
+msgid "# Albums"
+msgstr "Albom sayı"
+
+#: ../data/browser.ui.h:7
+msgid "# Files"
+msgstr "Fayl sayı"
+
+#: ../data/browser.ui.h:8 ../data/cddb_dialog.ui.h:13 ../data/preferences_dialog.ui.h:65 ../data/scan_dialog.ui.h:62 ../data/search_dialog.ui.h:16
+msgid "Album"
+msgstr "Albom"
+
+#: ../data/browser.ui.h:9 ../data/cddb_dialog.ui.h:38 ../data/playlist_dialog.ui.h:2 ../data/scan_dialog.ui.h:54 ../data/search_dialog.ui.h:12
+msgid "Filename"
+msgstr "Fayl adı"
+
+#: ../data/browser.ui.h:10 ../data/cddb_dialog.ui.h:39 ../data/preferences_dialog.ui.h:61 ../data/scan_dialog.ui.h:56 ../data/search_dialog.ui.h:13
+msgid "Title"
+msgstr "Başlıq"
+
+#: ../data/browser.ui.h:11 ../data/scan_dialog.ui.h:60 ../data/search_dialog.ui.h:15
+msgid "Album Artist"
+msgstr "Albomun ifaçısı"
+
+#: ../data/browser.ui.h:12 ../data/cddb_dialog.ui.h:40 ../data/search_dialog.ui.h:18
+msgid "Year"
+msgstr "İl"
+
+#: ../data/browser.ui.h:13
+msgid "Disc"
+msgstr "Disk"
+
+#: ../data/browser.ui.h:14 ../data/search_dialog.ui.h:19
+msgid "Track"
+msgstr "Trek"
+
+#: ../data/browser.ui.h:15 ../data/cddb_dialog.ui.h:43 ../data/preferences_dialog.ui.h:67 ../data/scan_dialog.ui.h:64 ../data/search_dialog.ui.h:20
+msgid "Genre"
+msgstr "Janr"
+
+#: ../data/browser.ui.h:16 ../data/preferences_dialog.ui.h:69 ../data/scan_dialog.ui.h:66 ../data/search_dialog.ui.h:21
+msgid "Comment"
+msgstr "Şərh"
+
+#: ../data/browser.ui.h:17 ../data/preferences_dialog.ui.h:71 ../data/scan_dialog.ui.h:68 ../data/search_dialog.ui.h:22 ../src/picture.c:213
+msgid "Composer"
+msgstr "Bəstəkar"
+
+#: ../data/browser.ui.h:18 ../data/search_dialog.ui.h:23
+msgid "Original Artist"
+msgstr "Orijinal ifaçı"
+
+#: ../data/browser.ui.h:19 ../data/scan_dialog.ui.h:72 ../data/search_dialog.ui.h:24
+msgid "Copyright"
+msgstr "Müəllif hüquqları"
+
+#: ../data/browser.ui.h:20 ../data/scan_dialog.ui.h:74 ../data/search_dialog.ui.h:25
+msgid "URL"
+msgstr "URL"
+
+#: ../data/browser.ui.h:21 ../data/scan_dialog.ui.h:76 ../data/search_dialog.ui.h:26
+msgid "Encoded By"
+msgstr "Kodlaşdıran"
+
+#: ../data/browser_dialogs.ui.h:1
+msgid "Browse Directory With"
+msgstr "Kataloqu bununla aç"
+
+#: ../data/browser_dialogs.ui.h:2
+msgid "Run Program"
+msgstr "Proqram işə sal"
+
+#: ../data/browser_dialogs.ui.h:3
+msgid "Enter the program to run; it will receive the current directory as a parameter"
+msgstr "İşə salınacaq proqramı daxil edin; o, cari kataloqu parametr kimi alacaq"
+
+#: ../data/browser_dialogs.ui.h:5 ../data/image_properties_dialog.ui.h:3 ../src/application_window.c:368 ../src/application_window.c:382 ../src/application_window.c:3015 ../src/browser.c:915 ../src/browser.c:3834 ../src/cddb_dialog.c:2140 ../src/easytag.c:464 ../src/easytag.c:471 ../src/easytag.c:596 ../src/tag_area.c:1522 ../src/tag_area.c:1848
+msgid "_Cancel"
+msgstr "İ_mtina et"
+
+#: ../data/browser_dialogs.ui.h:6
+msgid "_Execute"
+msgstr "İ_cra et"
+
+#: ../data/browser_dialogs.ui.h:7
+msgid "Open Files With"
+msgstr "Faylları bununla aç"
+
+#: ../data/browser_dialogs.ui.h:8
+msgid "Enter the program to run; it will receive the current files as a parameter"
+msgstr "İşə salınacaq proqramı daxil edin; o, cari faylları parametr kimi alacaq"
+
+#. Only directories changed
+#: ../data/browser_dialogs.ui.h:9 ../data/menus.ui.h:99 ../src/easytag.c:562
+msgid "Rename Directory"
+msgstr "Kataloqun adını dəyiş"
+
+#. Translators: Used when renaming a directory to a literal name (entered in a text field) rather than using a name generated from a mask.
+#: ../data/browser_dialogs.ui.h:11
+msgid "Literal name:"
+msgstr "Birbaşa ad:"
+
+#: ../data/browser_dialogs.ui.h:12 ../data/playlist_dialog.ui.h:3
+msgid "Use mask:"
+msgstr "Maskadan istifadə et:"
+
+#: ../data/browser_dialogs.ui.h:13 ../data/org.gnome.EasyTAG.gschema.xml.h:168
+msgid "Whether to use a mask when renaming directories"
+msgstr "Kataloqların adını dəyişəndə maskadan istifadə edilib-edilməyəcəyi"
+
+#: ../data/browser_dialogs.ui.h:14
+msgid "Select or type in a mask using codes (see Legend in Scanner Window) to rename the directory from tag fields"
+msgstr "Kataloqun adını teq sahələrindən dəyişmək üçün kodlarla (skaner pəncərəsindəki izahata baxın) maska seçin və ya yazın"
+
+#: ../data/browser_dialogs.ui.h:15
+msgid "Rename directory preview"
+msgstr "Kataloqun yeni adının önbaxışı"
+
+#: ../data/browser_dialogs.ui.h:16
+msgid "_Rename"
+msgstr "_Adını dəyiş"
+
+#: ../data/cddb_dialog.ui.h:1 ../data/toolbar.ui.h:28
+msgid "CDDB Search"
+msgstr "CDDB axtarışı"
+
+#: ../data/cddb_dialog.ui.h:2
+msgid "Search"
+msgstr "Axtar"
+
+#: ../data/cddb_dialog.ui.h:3
+msgid "Enter the words to search (separated by a space or ‘+’)"
+msgstr "Axtarılacaq sözləri daxil edin (boşluq və ya “+” ilə ayrılmış)"
+
+#: ../data/cddb_dialog.ui.h:4
+msgid "_Search"
+msgstr "_Axtar"
+
+#: ../data/cddb_dialog.ui.h:5
+msgid "Search Using Selected _Files"
+msgstr "Seçilmiş _fayllarla axtar"
+
+#: ../data/cddb_dialog.ui.h:6
+msgid "Generate the CDDB disc ID using the selected files (the order is important)"
+msgstr "Seçilmiş fayllardan CDDB disk identifikatorunu yarat (sıra vacibdir)"
+
+#: ../data/cddb_dialog.ui.h:7 ../data/toolbar.ui.h:31
+msgid "Stop"
+msgstr "Dayandır"
+
+#: ../data/cddb_dialog.ui.h:8
+msgid "Stop the search"
+msgstr "Axtarışı dayandır"
+
+#: ../data/cddb_dialog.ui.h:9
+msgid "Manual Search Options"
+msgstr "Əl ilə axtarış seçimləri"
+
+#. Translators: header for CDDB fields to use when searching
+#: ../data/cddb_dialog.ui.h:11
+msgid "Search Fields"
+msgstr "Axtarış sahələri"
+
+#: ../data/cddb_dialog.ui.h:14
+msgid "Track Name"
+msgstr "Trekin adı"
+
+#: ../data/cddb_dialog.ui.h:15 ../data/preferences_dialog.ui.h:91 ../src/picture.c:191
+msgid "Other"
+msgstr "Digər"
+
+#: ../data/cddb_dialog.ui.h:16
+msgid "Categories"
+msgstr "Kateqoriyalar"
+
+#: ../data/cddb_dialog.ui.h:17
+msgid "Blues"
+msgstr "Blüz"
+
+#: ../data/cddb_dialog.ui.h:18
+msgid "Classical"
+msgstr "Klassik"
+
+#: ../data/cddb_dialog.ui.h:19
+msgid "Country"
+msgstr "Kantri"
+
+#: ../data/cddb_dialog.ui.h:20
+msgid "Folk"
+msgstr "Folk"
+
+#: ../data/cddb_dialog.ui.h:21
+msgid "Jazz"
+msgstr "Caz"
+
+#: ../data/cddb_dialog.ui.h:22
+msgid "Misc."
+msgstr "Müxtəlif"
+
+#: ../data/cddb_dialog.ui.h:23
+msgid "New Age"
+msgstr "Nyu-eyc"
+
+#: ../data/cddb_dialog.ui.h:24
+msgid "Reggae"
+msgstr "Reqqi"
+
+#: ../data/cddb_dialog.ui.h:25
+msgid "Rock"
+msgstr "Rok"
+
+#: ../data/cddb_dialog.ui.h:26
+msgid "Soundtrack"
+msgstr "Saundtrek"
+
+#: ../data/cddb_dialog.ui.h:27
+msgid "Results"
+msgstr "Nəticələr"
+
+#: ../data/cddb_dialog.ui.h:28
+msgid "Artist / Album"
+msgstr "İfaçı / Albom"
+
+#: ../data/cddb_dialog.ui.h:29
+msgid "Category"
+msgstr "Kateqoriya"
+
+#: ../data/cddb_dialog.ui.h:30
+msgid "Select lines from which tags will be applied to your files list. All lines will be processed if no line is selected.\\nYou can also reorder lines in this list before using the ‘apply’ button"
+msgstr "Teqləri fayl siyahınıza tətbiq ediləcək sətirləri seçin. Heç bir sətir seçilməsə, bütün sətirlər emal ediləcək.\\n“Tətbiq et” düyməsindən istifadə etməzdən əvvəl bu siyahıda sətirlərin sırasını da dəyişə bilərsiniz"
+
+#. Translators: column header for track number.
+#: ../data/cddb_dialog.ui.h:32
+msgid "#"
+msgstr "#"
+
+#: ../data/cddb_dialog.ui.h:33
+msgid "Duration"
+msgstr "Müddət"
+
+#: ../data/cddb_dialog.ui.h:34
+msgid "Select all lines"
+msgstr "Bütün sətirləri seç"
+
+#: ../data/cddb_dialog.ui.h:35
+msgid "Invert line selection"
+msgstr "Sətir seçimini tərsinə çevir"
+
+#: ../data/cddb_dialog.ui.h:36
+msgid "Unselect all lines"
+msgstr "Bütün sətirlərin seçimini ləğv et"
+
+#: ../data/cddb_dialog.ui.h:37 ../data/menus.ui.h:24
+msgid "Fill Tags"
+msgstr "Teqləri doldur"
+
+#: ../data/cddb_dialog.ui.h:41
+msgid "Track Number"
+msgstr "Trekin nömrəsi"
+
+#: ../data/cddb_dialog.ui.h:42
+msgid "Number of Tracks"
+msgstr "Treklərin sayı"
+
+#: ../data/cddb_dialog.ui.h:44 ../data/load_files_dialog.ui.h:14
+msgid "Run the current scanner for each file"
+msgstr "Cari skaneri hər fayl üçün işə sal"
+
+#: ../data/cddb_dialog.ui.h:45 ../data/org.gnome.EasyTAG.gschema.xml.h:28
+msgid "Whether to run the tag scanner, with the current settings, on the CDDB results"
+msgstr "Teq skanerinin cari tənzimləmələrlə CDDB nəticələrində işə salınıb-salınmayacağı"
+
+#: ../data/cddb_dialog.ui.h:46
+msgid "Match lines with the Levenshtein algorithm"
+msgstr "Sətirləri Levenşteyn alqoritmi ilə uyğunlaşdır"
+
+#: ../data/cddb_dialog.ui.h:47 ../data/preferences_dialog.ui.h:143 ../data/org.gnome.EasyTAG.gschema.xml.h:24
+msgid "Whether to use the DLM algorithm to match CDDB results to files"
+msgstr "CDDB nəticələrini fayllarla uyğunlaşdırmaq üçün DLM alqoritmindən istifadə edilib-edilməyəcəyi"
+
+#: ../data/cddb_dialog.ui.h:48 ../data/load_files_dialog.ui.h:16 ../data/playlist_dialog.ui.h:18 ../data/preferences_dialog.ui.h:160 ../data/scan_dialog.ui.h:113 ../data/search_dialog.ui.h:11
+msgid "_Close"
+msgstr "_Bağla"
+
+#: ../data/cddb_dialog.ui.h:49 ../data/load_files_dialog.ui.h:17 ../src/cddb_dialog.c:2141
+msgid "_Apply"
+msgstr "_Tətbiq et"
+
+#: ../data/cddb_dialog.ui.h:50
+msgid "Load the selected lines or all lines (if no lines are selected)"
+msgstr "Seçilmiş sətirləri və ya (heç biri seçilməyibsə) bütün sətirləri yüklə"
+
+#. Default values are MPEG data.
+#: ../data/file_area.ui.h:1 ../src/application_window.c:2180 ../src/file_area.c:155
+msgid "File"
+msgstr "Fayl"
+
+#: ../data/file_area.ui.h:2
+msgid "0/0:"
+msgstr "0/0:"
+
+#. Nothing to display
+#. Version changed to encoder version
+#. Encoder version
+#: ../data/file_area.ui.h:3 ../src/file_area.c:156 ../src/tags/flac_header.c:185 ../src/tags/monkeyaudio_header.c:82 ../src/tags/musepack_header.c:84 ../src/tags/ogg_header.c:399 ../src/tags/opus_header.c:227 ../src/tags/wavpack_header.c:140
+msgid "Encoder:"
+msgstr "Kodlayıcı:"
+
+#: ../data/file_area.ui.h:4
+msgid "Bitrate:"
+msgstr "Bit sürəti:"
+
+#: ../data/file_area.ui.h:5
+msgid "Sample rate:"
+msgstr "Diskretləşdirmə tezliyi:"
+
+#. Mode
+#: ../data/file_area.ui.h:6 ../src/file_area.c:160 ../src/tags/mpeg_header.c:282
+msgid "Mode:"
+msgstr "Rejim:"
+
+#: ../data/file_area.ui.h:7
+msgid "Size:"
+msgstr "Ölçü:"
+
+#: ../data/file_area.ui.h:8
+msgid "Duration:"
+msgstr "Müddət:"
+
+#: ../data/image_properties_dialog.ui.h:1
+msgid "Image Type"
+msgstr "Şəkil növü"
+
+#: ../data/image_properties_dialog.ui.h:2 ../src/picture.c:305
+msgid "Description"
+msgstr "Təsvir"
+
+#: ../data/image_properties_dialog.ui.h:4
+msgid "_Accept"
+msgstr "_Qəbul et"
+
+#: ../data/log_area.ui.h:1 ../data/preferences_dialog.ui.h:15
+msgid "Log"
+msgstr "Jurnal"
+
+#: ../data/load_files_dialog.ui.h:1
+msgid "Load Filenames From a Text File"
+msgstr "Fayl adlarını mətn faylından yüklə"
+
+#: ../data/load_files_dialog.ui.h:2
+msgid "File:"
+msgstr "Fayl:"
+
+#: ../data/load_files_dialog.ui.h:3
+msgid "Choose a Text File"
+msgstr "Mətn faylı seçin"
+
+#: ../data/load_files_dialog.ui.h:4
+msgid "_Load"
+msgstr "_Yüklə"
+
+#: ../data/load_files_dialog.ui.h:5
+msgid "Content of Text File"
+msgstr "Mətn faylının məzmunu"
+
+#: ../data/load_files_dialog.ui.h:6
+msgid "Insert a blank line before the selected line"
+msgstr "Seçilmiş sətirdən əvvəl boş sətir daxil et"
+
+#: ../data/load_files_dialog.ui.h:7
+msgid "Delete the selected line"
+msgstr "Seçilmiş sətri sil"
+
+#: ../data/load_files_dialog.ui.h:8 ../src/load_files_dialog.c:750 ../src/load_files_dialog.c:853
+msgid "Delete all blank lines"
+msgstr "Bütün boş sətirləri sil"
+
+#: ../data/load_files_dialog.ui.h:9
+msgid "Move the selected line up"
+msgstr "Seçilmiş sətri yuxarı köçür"
+
+#: ../data/load_files_dialog.ui.h:10
+msgid "Move the selected line down"
+msgstr "Seçilmiş sətri aşağı köçür"
+
+#: ../data/load_files_dialog.ui.h:11 ../src/load_files_dialog.c:768 ../src/load_files_dialog.c:871
+msgid "Reload"
+msgstr "Yenidən yüklə"
+
+#: ../data/load_files_dialog.ui.h:12
+msgid "List of Files"
+msgstr "Faylların siyahısı"
+
+#: ../data/load_files_dialog.ui.h:13
+msgid "Selected line:"
+msgstr "Seçilmiş sətir:"
+
+#: ../data/load_files_dialog.ui.h:15 ../data/org.gnome.EasyTAG.gschema.xml.h:117
+msgid "Whether to run the currently selected scanner on filenames loaded from a text file"
+msgstr "Hazırda seçilmiş skanerin mətn faylından yüklənmiş fayl adlarında işə salınıb-salınmayacağı"
+
+#: ../data/menus.ui.h:1
+msgid "_Help"
+msgstr "_Kömək"
+
+#: ../data/menus.ui.h:2
+msgid "_About"
+msgstr "_Haqqında"
+
+#: ../data/menus.ui.h:3
+msgid "_Quit"
+msgstr "_Çıx"
+
+#: ../data/menus.ui.h:4
+msgid "_File"
+msgstr "_Fayl"
+
+#: ../data/menus.ui.h:5
+msgid "Open Files With…"
+msgstr "Faylları bununla aç…"
+
+#: ../data/menus.ui.h:6
+msgid "Run Audio Player"
+msgstr "Səs oxuducusunu işə sal"
+
+#: ../data/menus.ui.h:7 ../data/toolbar.ui.h:23
+msgid "Invert File Selection"
+msgstr "Fayl seçimini tərsinə çevir"
+
+#: ../data/menus.ui.h:8
+msgid "Delete Files"
+msgstr "Faylları sil"
+
+#: ../data/menus.ui.h:9
+msgid "Undo for File"
+msgstr "Fayl üçün geri qaytar"
+
+#: ../data/menus.ui.h:10
+msgid "Redo for File"
+msgstr "Fayl üçün təkrarla"
+
+#: ../data/menus.ui.h:11 ../data/toolbar.ui.h:17
+msgid "_Save Files"
+msgstr "Faylları _saxla"
+
+#: ../data/menus.ui.h:12
+msgid "_Force Save Files"
+msgstr "Faylları _məcburi saxla"
+
+#: ../data/menus.ui.h:13
+msgid "_Edit"
+msgstr "_Redaktə et"
+
+#: ../data/menus.ui.h:14 ../data/toolbar.ui.h:25
+msgid "_Find…"
+msgstr "_Tap…"
+
+#: ../data/menus.ui.h:15
+msgid "Select All"
+msgstr "Hamısını seç"
+
+#: ../data/menus.ui.h:16
+msgid "Unselect All"
+msgstr "Hamısının seçimini ləğv et"
+
+#: ../data/menus.ui.h:17
+msgid "Undo"
+msgstr "Geri qaytar"
+
+#: ../data/menus.ui.h:18
+msgid "Redo"
+msgstr "Təkrarla"
+
+#: ../data/menus.ui.h:19 ../data/toolbar.ui.h:11
+msgid "_Remove Tags"
+msgstr "Teqləri _sil"
+
+#: ../data/menus.ui.h:20
+msgid "_Preferences"
+msgstr "_Seçimlər"
+
+#: ../data/menus.ui.h:21
+msgid "_View"
+msgstr "_Görünüş"
+
+#: ../data/menus.ui.h:22
+msgid "Show Scanner"
+msgstr "Skaneri göstər"
+
+#: ../data/menus.ui.h:23
+msgid "Scanner Mode"
+msgstr "Skaner rejimi"
+
+#: ../data/menus.ui.h:25
+msgid "Rename Files and Directories"
+msgstr "Faylların və kataloqların adını dəyiş"
+
+#: ../data/menus.ui.h:26 ../data/scan_dialog.ui.h:109
+msgid "Process Fields"
+msgstr "Sahələri emal et"
+
+#: ../data/menus.ui.h:27 ../data/toolbar.ui.h:19
+msgid "Directory Tree"
+msgstr "Kataloq ağacı"
+
+#: ../data/menus.ui.h:28 ../data/toolbar.ui.h:21
+msgid "Artists and Albums"
+msgstr "İfaçılar və albomlar"
+
+#: ../data/menus.ui.h:29
+msgid "Sort List by Tag"
+msgstr "Siyahını teqə görə sırala"
+
+#: ../data/menus.ui.h:30
+msgid "Ascending by track number"
+msgstr "Trek nömrəsinə görə artan"
+
+#: ../data/menus.ui.h:31
+msgid "Descending by track number"
+msgstr "Trek nömrəsinə görə azalan"
+
+#: ../data/menus.ui.h:32
+msgid "Ascending by title"
+msgstr "Başlığa görə artan"
+
+#: ../data/menus.ui.h:33
+msgid "Descending by title"
+msgstr "Başlığa görə azalan"
+
+#: ../data/menus.ui.h:34
+msgid "Ascending by artist"
+msgstr "İfaçıya görə artan"
+
+#: ../data/menus.ui.h:35
+msgid "Descending by artist"
+msgstr "İfaçıya görə azalan"
+
+#: ../data/menus.ui.h:36
+msgid "Ascending by album artist"
+msgstr "Albomun ifaçısına görə artan"
+
+#: ../data/menus.ui.h:37
+msgid "Descending by album artist"
+msgstr "Albomun ifaçısına görə azalan"
+
+#: ../data/menus.ui.h:38
+msgid "Ascending by album"
+msgstr "Alboma görə artan"
+
+#: ../data/menus.ui.h:39
+msgid "Descending by album"
+msgstr "Alboma görə azalan"
+
+#: ../data/menus.ui.h:40
+msgid "Ascending by year"
+msgstr "İlə görə artan"
+
+#: ../data/menus.ui.h:41
+msgid "Descending by year"
+msgstr "İlə görə azalan"
+
+#: ../data/menus.ui.h:42
+msgid "Ascending by genre"
+msgstr "Janra görə artan"
+
+#: ../data/menus.ui.h:43
+msgid "Descending by genre"
+msgstr "Janra görə azalan"
+
+#: ../data/menus.ui.h:44
+msgid "Ascending by comment"
+msgstr "Şərhə görə artan"
+
+#: ../data/menus.ui.h:45
+msgid "Descending by comment"
+msgstr "Şərhə görə azalan"
+
+#: ../data/menus.ui.h:46
+msgid "Ascending by composer"
+msgstr "Bəstəkara görə artan"
+
+#: ../data/menus.ui.h:47
+msgid "Descending by composer"
+msgstr "Bəstəkara görə azalan"
+
+#: ../data/menus.ui.h:48
+msgid "Ascending by original artist"
+msgstr "Orijinal ifaçıya görə artan"
+
+#: ../data/menus.ui.h:49
+msgid "Descending by original artist"
+msgstr "Orijinal ifaçıya görə azalan"
+
+#: ../data/menus.ui.h:50
+msgid "Ascending by copyright"
+msgstr "Müəllif hüququna görə artan"
+
+#: ../data/menus.ui.h:51
+msgid "Descending by copyright"
+msgstr "Müəllif hüququna görə azalan"
+
+#: ../data/menus.ui.h:52
+msgid "Ascending by URL"
+msgstr "URL-ə görə artan"
+
+#: ../data/menus.ui.h:53
+msgid "Descending by URL"
+msgstr "URL-ə görə azalan"
+
+#: ../data/menus.ui.h:54
+msgid "Ascending by encoder name"
+msgstr "Kodlayıcının adına görə artan"
+
+#: ../data/menus.ui.h:55
+msgid "Descending by encoder name"
+msgstr "Kodlayıcının adına görə azalan"
+
+#: ../data/menus.ui.h:56
+msgid "Sort List by Property"
+msgstr "Siyahını xüsusiyyətə görə sırala"
+
+#: ../data/menus.ui.h:57
+msgid "Ascending by filename"
+msgstr "Fayl adına görə artan"
+
+#: ../data/menus.ui.h:58
+msgid "Descending by filename"
+msgstr "Fayl adına görə azalan"
+
+#: ../data/menus.ui.h:59
+msgid "Ascending by creation date"
+msgstr "Yaradılma tarixinə görə artan"
+
+#: ../data/menus.ui.h:60
+msgid "Descending by creation date"
+msgstr "Yaradılma tarixinə görə azalan"
+
+#: ../data/menus.ui.h:61
+msgid "Ascending by file type"
+msgstr "Fayl növünə görə artan"
+
+#: ../data/menus.ui.h:62
+msgid "Descending by file type"
+msgstr "Fayl növünə görə azalan"
+
+#: ../data/menus.ui.h:63
+msgid "Ascending by file size"
+msgstr "Fayl ölçüsünə görə artan"
+
+#: ../data/menus.ui.h:64
+msgid "Descending by file size"
+msgstr "Fayl ölçüsünə görə azalan"
+
+#: ../data/menus.ui.h:65
+msgid "Ascending by duration"
+msgstr "Müddətə görə artan"
+
+#: ../data/menus.ui.h:66
+msgid "Descending by duration"
+msgstr "Müddətə görə azalan"
+
+#: ../data/menus.ui.h:67
+msgid "Ascending by bit rate"
+msgstr "Bit sürətinə görə artan"
+
+#: ../data/menus.ui.h:68
+msgid "Descending by bit rate"
+msgstr "Bit sürətinə görə azalan"
+
+#: ../data/menus.ui.h:69
+msgid "Ascending by sample rate"
+msgstr "Diskretləşdirmə tezliyinə görə artan"
+
+#: ../data/menus.ui.h:70
+msgid "Descending by sample rate"
+msgstr "Diskretləşdirmə tezliyinə görə azalan"
+
+#: ../data/menus.ui.h:71
+msgid "Collapse Tree"
+msgstr "Ağacı yığ"
+
+#: ../data/menus.ui.h:72
+msgid "Reload Tree"
+msgstr "Ağacı yenidən yüklə"
+
+#: ../data/menus.ui.h:73
+msgid "Reload Directory"
+msgstr "Kataloqu yenidən yüklə"
+
+#: ../data/menus.ui.h:74
+msgid "Show Hidden Directories"
+msgstr "Gizli kataloqları göstər"
+
+#: ../data/menus.ui.h:75
+msgid "_Browser"
+msgstr "_Bələdçi"
+
+#: ../data/menus.ui.h:76
+msgid "Set _Current Path as Default"
+msgstr "_Cari yolu standart et"
+
+#: ../data/menus.ui.h:77
+msgid "Rename Directory…"
+msgstr "Kataloqun adını dəyiş…"
+
+#: ../data/menus.ui.h:78
+msgid "Browse Directory With…"
+msgstr "Kataloqu bununla aç…"
+
+#: ../data/menus.ui.h:79
+msgid "Browse _Subdirectories"
+msgstr "_Alt kataloqlara bax"
+
+#: ../data/menus.ui.h:80
+msgid "_Miscellaneous"
+msgstr "_Müxtəlif"
+
+#: ../data/menus.ui.h:81
+msgid "CDD_B Search…"
+msgstr "CDD_B axtarışı…"
+
+#: ../data/menus.ui.h:82
+msgid "Load Filenames From a Text File…"
+msgstr "Fayl adlarını mətn faylından yüklə…"
+
+#: ../data/menus.ui.h:83 ../data/toolbar.ui.h:29
+msgid "Generate Playlist…"
+msgstr "Pleylist yarat…"
+
+#: ../data/menus.ui.h:84
+msgid "_Go"
+msgstr "_Keçid"
+
+#: ../data/menus.ui.h:85
+msgid "_Home Directory"
+msgstr "_Ev kataloqu"
+
+#: ../data/menus.ui.h:86
+msgid "Desktop Directory"
+msgstr "İş masası kataloqu"
+
+#: ../data/menus.ui.h:87
+msgid "Documents Directory"
+msgstr "Sənədlər kataloqu"
+
+#: ../data/menus.ui.h:88
+msgid "Downloads Directory"
+msgstr "Endirmələr kataloqu"
+
+#: ../data/menus.ui.h:89
+msgid "Music Directory"
+msgstr "Musiqi kataloqu"
+
+#: ../data/menus.ui.h:90
+msgid "_Parent Directory"
+msgstr "_Üst kataloq"
+
+#: ../data/menus.ui.h:91
+msgid "_Default Directory"
+msgstr "_Standart kataloq"
+
+#: ../data/menus.ui.h:92 ../data/toolbar.ui.h:1
+msgid "_First File"
+msgstr "_Birinci fayl"
+
+#: ../data/menus.ui.h:93
+msgid "Previous File"
+msgstr "Əvvəlki fayl"
+
+#: ../data/menus.ui.h:94 ../data/toolbar.ui.h:5
+msgid "_Next File"
+msgstr "_Növbəti fayl"
+
+#: ../data/menus.ui.h:95 ../data/toolbar.ui.h:7
+msgid "_Last File"
+msgstr "_Sonuncu fayl"
+
+#: ../data/menus.ui.h:96
+msgid "Home Directory"
+msgstr "Ev kataloqu"
+
+#: ../data/menus.ui.h:97
+msgid "Default Directory"
+msgstr "Standart kataloq"
+
+#: ../data/menus.ui.h:98
+msgid "Set Current Path as Default"
+msgstr "Cari yolu standart et"
+
+#: ../data/menus.ui.h:100
+msgid "Browse Subdirectories"
+msgstr "Alt kataloqlara bax"
+
+#: ../data/menus.ui.h:101
+msgid "Invert Selection"
+msgstr "Seçimi tərsinə çevir"
+
+#: ../data/menus.ui.h:102
+msgid "CDDB Search Files…"
+msgstr "Faylları CDDB-də axtar…"
+
+#: ../data/menus.ui.h:103
+msgid "Find…"
+msgstr "Tap…"
+
+#: ../data/menus.ui.h:104
+msgid "Clear Log"
+msgstr "Jurnalı təmizlə"
+
+#: ../data/playlist_dialog.ui.h:1
+msgid "Generate Playlist"
+msgstr "Pleylist yarat"
+
+#: ../data/playlist_dialog.ui.h:4
+msgid "Use directory name"
+msgstr "Kataloqun adından istifadə et"
+
+#: ../data/playlist_dialog.ui.h:5
+msgid "Options"
+msgstr "Seçimlər"
+
+#: ../data/playlist_dialog.ui.h:6
+msgid "Include only the selected files"
+msgstr "Yalnız seçilmiş faylları daxil et"
+
+#: ../data/playlist_dialog.ui.h:7 ../data/org.gnome.EasyTAG.gschema.xml.h:144
+msgid "Whether to use only the selected files or all files when creating playlists"
+msgstr "Pleylist yaradanda yalnız seçilmiş fayllardan, yoxsa bütün fayllardan istifadə ediləcəyi"
+
+#: ../data/playlist_dialog.ui.h:8
+msgid "Use full path for files in playlist"
+msgstr "Pleylistdə fayllar üçün tam yoldan istifadə et"
+
+#: ../data/playlist_dialog.ui.h:9
+msgid "Use relative path for files in playlist"
+msgstr "Pleylistdə fayllar üçün nisbi yoldan istifadə et"
+
+#: ../data/playlist_dialog.ui.h:10
+msgid "Create playlist in the parent directory"
+msgstr "Pleylisti üst kataloqda yarat"
+
+#: ../data/playlist_dialog.ui.h:11 ../data/org.gnome.EasyTAG.gschema.xml.h:148
+msgid "Whether to create the playlist in the parent directory"
+msgstr "Pleylistin üst kataloqda yaradılıb-yaradılmayacağı"
+
+#: ../data/playlist_dialog.ui.h:12
+msgid "Use DOS directory separator"
+msgstr "DOS kataloq ayırıcısından istifadə et"
+
+#: ../data/playlist_dialog.ui.h:13 ../data/org.gnome.EasyTAG.gschema.xml.h:150
+msgid "Whether to use backslash as directory separator when generating playlists"
+msgstr "Pleylist yaradanda kataloq ayırıcısı kimi tərs kəsr xəttindən istifadə edilib-edilməyəcəyi"
+
+#: ../data/playlist_dialog.ui.h:14
+msgid "Content"
+msgstr "Məzmun"
+
+#: ../data/playlist_dialog.ui.h:15
+msgid "Write only list of files"
+msgstr "Yalnız fayl siyahısını yaz"
+
+#: ../data/playlist_dialog.ui.h:16
+msgid "Write information using filename"
+msgstr "Məlumatı fayl adı ilə yaz"
+
+#: ../data/playlist_dialog.ui.h:17
+msgid "Write information using:"
+msgstr "Məlumatı bununla yaz:"
+
+#: ../data/playlist_dialog.ui.h:19 ../src/application_window.c:3016 ../src/browser.c:916 ../src/easytag.c:234 ../src/easytag.c:465 ../src/easytag.c:472 ../src/easytag.c:597 ../src/easytag.c:604 ../src/tag_area.c:1850
+msgid "_Save"
+msgstr "_Saxla"
+
+#: ../data/preferences_dialog.ui.h:1
+msgid "Preferences"
+msgstr "Seçimlər"
+
+#: ../data/preferences_dialog.ui.h:2
+msgid "Browser"
+msgstr "Bələdçi"
+
+#: ../data/preferences_dialog.ui.h:3
+msgid "Default Directory:"
+msgstr "Standart kataloq:"
+
+#: ../data/preferences_dialog.ui.h:4 ../data/org.gnome.EasyTAG.gschema.xml.h:4
+msgid "The default path to search for music files"
+msgstr "Musiqi fayllarının axtarılacağı standart yol"
+
+#: ../data/preferences_dialog.ui.h:5
+msgid "Load on startup the default directory or the directory passed as argument"
+msgstr "Başlanğıcda standart kataloqu və ya arqument kimi verilmiş kataloqu yüklə"
+
+#: ../data/preferences_dialog.ui.h:6 ../data/org.gnome.EasyTAG.gschema.xml.h:2
+msgid "Whether to load the default path (or the path passed as an argument) on application startup"
+msgstr "Tətbiq başlayanda standart yolun (və ya arqument kimi verilmiş yolun) yüklənib-yüklənməyəcəyi"
+
+#: ../data/preferences_dialog.ui.h:7 ../data/org.gnome.EasyTAG.gschema.xml.h:5
+msgid "Browse subdirectories"
+msgstr "Alt kataloqlara bax"
+
+#: ../data/preferences_dialog.ui.h:8 ../data/org.gnome.EasyTAG.gschema.xml.h:6
+msgid "Whether to search subdirectories for audio files when reading a directory in the browser"
+msgstr "Bələdçidə kataloq oxunanda səs fayllarının alt kataloqlarda da axtarılıb-axtarılmayacağı"
+
+#: ../data/preferences_dialog.ui.h:9 ../data/org.gnome.EasyTAG.gschema.xml.h:9
+msgid "Expand the subdirectories of the selected directory"
+msgstr "Seçilmiş kataloqun alt kataloqlarını aç"
+
+#: ../data/preferences_dialog.ui.h:10 ../data/org.gnome.EasyTAG.gschema.xml.h:10
+msgid "Whether to expand the subdirectories of a node in the directory browser when selecting it"
+msgstr "Kataloq bələdçisində qovşaq seçiləndə onun alt kataloqlarının açılıb-açılmayacağı"
+
+#: ../data/preferences_dialog.ui.h:11
+msgid "Search hidden directories"
+msgstr "Gizli kataloqlarda axtar"
+
+#: ../data/preferences_dialog.ui.h:12 ../data/org.gnome.EasyTAG.gschema.xml.h:8
+msgid "Whether to show hidden directories when showing a directory in the browser"
+msgstr "Bələdçidə kataloq göstəriləndə gizli kataloqların da göstərilib-göstərilməyəcəyi"
+
+#: ../data/preferences_dialog.ui.h:13 ../data/org.gnome.EasyTAG.gschema.xml.h:43
+msgid "Sort files case-sensitively"
+msgstr "Faylları registrə həssas sırala"
+
+#: ../data/preferences_dialog.ui.h:14 ../data/org.gnome.EasyTAG.gschema.xml.h:44
+msgid "Whether file sorting is case-sensitive"
+msgstr "Faylların sıralanmasının registrə həssas olub-olmaması"
+
+#: ../data/preferences_dialog.ui.h:16 ../data/org.gnome.EasyTAG.gschema.xml.h:47
+msgid "Show the log"
+msgstr "Jurnalı göstər"
+
+#: ../data/preferences_dialog.ui.h:17 ../data/org.gnome.EasyTAG.gschema.xml.h:48
+msgid "Whether to show the log in the main window"
+msgstr "Əsas pəncərədə jurnalın göstərilib-göstərilməyəcəyi"
+
+#: ../data/preferences_dialog.ui.h:18
+msgid "General"
+msgstr "Ümumi"
+
+#: ../data/preferences_dialog.ui.h:19 ../data/org.gnome.EasyTAG.gschema.xml.h:39
+msgid "Show audio file header summary"
+msgstr "Səs faylının başlıq xülasəsini göstər"
+
+#: ../data/preferences_dialog.ui.h:20 ../data/org.gnome.EasyTAG.gschema.xml.h:40
+msgid "Whether to show header information, such as bit rate and duration, for audio files"
+msgstr "Səs faylları üçün bit sürəti və müddət kimi başlıq məlumatının göstərilib-göstərilməyəcəyi"
+
+#: ../data/preferences_dialog.ui.h:21
+msgid "Display changed files in list using:"
+msgstr "Dəyişdirilmiş faylları siyahıda belə göstər:"
+
+#: ../data/preferences_dialog.ui.h:22
+msgid "Red color"
+msgstr "Qırmızı rəng"
+
+#: ../data/preferences_dialog.ui.h:23
+msgid "Bold style"
+msgstr "Qalın üslub"
+
+#: ../data/preferences_dialog.ui.h:24
+msgid "Interface"
+msgstr "İnterfeys"
+
+#: ../data/preferences_dialog.ui.h:25
+msgid "File Settings"
+msgstr "Fayl tənzimləmələri"
+
+#: ../data/preferences_dialog.ui.h:26 ../data/org.gnome.EasyTAG.gschema.xml.h:35
+msgid "Preserve modification time when writing files"
+msgstr "Faylları yazanda dəyişdirilmə vaxtını saxla"
+
+#: ../data/preferences_dialog.ui.h:27 ../data/org.gnome.EasyTAG.gschema.xml.h:36
+msgid "Whether to preserve the existing modification time when editing files"
+msgstr "Fayllar redaktə ediləndə mövcud dəyişdirilmə vaxtının saxlanılıb-saxlanılmayacağı"
+
+#: ../data/preferences_dialog.ui.h:28 ../data/org.gnome.EasyTAG.gschema.xml.h:37
+msgid "Update parent directory modification time when writing files"
+msgstr "Faylları yazanda üst kataloqun dəyişdirilmə vaxtını yenilə"
+
+#: ../data/preferences_dialog.ui.h:29 ../data/org.gnome.EasyTAG.gschema.xml.h:38
+msgid "Whether to update the modification time on the parent directory when editing files"
+msgstr "Fayllar redaktə ediləndə üst kataloqun dəyişdirilmə vaxtının yenilənib-yenilənməyəcəyi"
+
+#. Translators: a section header in the Files tab of the preferences dialog.
+#: ../data/preferences_dialog.ui.h:31
+msgid "Filenames"
+msgstr "Fayl adları"
+
+#: ../data/preferences_dialog.ui.h:32 ../data/org.gnome.EasyTAG.gschema.xml.h:175
+msgid "Replace illegal characters when renaming"
+msgstr "Adı dəyişəndə icazəsiz simvolları əvəz et"
+
+#: ../data/preferences_dialog.ui.h:33
+msgid "Convert characters which cannot be represented in filenames on the FAT32/16 and Joliet filesystems (‘\\’, ‘:’, ‘;’, ‘*’, ‘?’, ‘\"’, ‘<’, ‘>’, ‘|’)"
+msgstr "FAT32/16 və Joliet fayl sistemlərində fayl adlarında göstərilə bilməyən simvolları çevir (“\\”, “:”, “;”, “*”, “?”, “\"”, “<”, “>”, “|”)"
+
+#: ../data/preferences_dialog.ui.h:34
+msgid "Convert filename extension to:"
+msgstr "Fayl adının uzantısını buna çevir:"
+
+#: ../data/preferences_dialog.ui.h:35
+msgid "Lower Case"
+msgstr "Kiçik hərflər"
+
+#: ../data/preferences_dialog.ui.h:36
+msgid "For example, the extension will be converted to ‘.mp3’"
+msgstr "Məsələn, uzantı “.mp3” olacaq"
+
+#: ../data/preferences_dialog.ui.h:37
+msgid "Upper Case"
+msgstr "Böyük hərflər"
+
+#: ../data/preferences_dialog.ui.h:38
+msgid "For example, the extension will be converted to ‘.MP3’"
+msgstr "Məsələn, uzantı “.MP3” olacaq"
+
+#: ../data/preferences_dialog.ui.h:39
+msgid "No Change"
+msgstr "Dəyişiklik yoxdur"
+
+#: ../data/preferences_dialog.ui.h:40
+msgid "The extension will not be modified"
+msgstr "Uzantı dəyişdirilməyəcək"
+
+#: ../data/preferences_dialog.ui.h:41
+msgid "Filename Encoding"
+msgstr "Fayl adının kodlaşdırması"
+
+#: ../data/preferences_dialog.ui.h:42
+msgid "Try another character encoding"
+msgstr "Başqa simvol kodlaşdırmasını sına"
+
+#: ../data/preferences_dialog.ui.h:43
+msgid "Try to use the encoding associated with your locale and if this fails, try the ISO-8859-1 character encoding"
+msgstr "Lokalınıza uyğun kodlaşdırmanı, alınmasa, ISO-8859-1 simvol kodlaşdırmasını sına"
+
+#: ../data/preferences_dialog.ui.h:44
+msgid "Transliterate characters into the system character encoding"
+msgstr "Simvolları sistemin simvol kodlaşdırmasına transliterasiya et"
+
+#: ../data/preferences_dialog.ui.h:45
+msgid "Replace unsupported characters with a similar character from the target character encoding"
+msgstr "Dəstəklənməyən simvolları hədəf simvol kodlaşdırmasındakı oxşar simvolla əvəz et"
+
+#: ../data/preferences_dialog.ui.h:46
+msgid "Use the system character encoding and silently discard unsupported characters"
+msgstr "Sistemin simvol kodlaşdırmasından istifadə et və dəstəklənməyən simvolları səssizcə at"
+
+#: ../data/preferences_dialog.ui.h:47
+msgid "Discard characters which cannot be represented in the target character encoding"
+msgstr "Hədəf simvol kodlaşdırmasında göstərilə bilməyən simvolları at"
+
+#: ../data/preferences_dialog.ui.h:48
+msgid "Files"
+msgstr "Fayllar"
+
+#: ../data/preferences_dialog.ui.h:49
+msgid "Automatically complete date field"
+msgstr "Tarix sahəsini avtomatik tamamla"
+
+#: ../data/preferences_dialog.ui.h:50 ../data/org.gnome.EasyTAG.gschema.xml.h:82
+msgid "Whether to automatically complete the date tag"
+msgstr "Tarix teqinin avtomatik tamamlanıb-tamamlanmayacağı"
+
+#: ../data/preferences_dialog.ui.h:51 ../data/org.gnome.EasyTAG.gschema.xml.h:87
+msgid "Automatically select the type of the image based on its filename"
+msgstr "Şəklin növünü fayl adına görə avtomatik seç"
+
+#: ../data/preferences_dialog.ui.h:52
+msgid "Whether to, when adding cover art, automatically select a type for an image based on its filename"
+msgstr "Üz qabığı əlavə ediləndə şəklin növünün fayl adına görə avtomatik seçilib-seçilməyəcəyi"
+
+#: ../data/preferences_dialog.ui.h:53 ../data/org.gnome.EasyTAG.gschema.xml.h:93
+msgid "Preserve the tag field focus"
+msgstr "Teq sahəsinin fokusunu saxla"
+
+#: ../data/preferences_dialog.ui.h:54 ../data/org.gnome.EasyTAG.gschema.xml.h:94
+msgid "Whether to preserve focus on the current tag field when switching file"
+msgstr "Fayl dəyişəndə cari teq sahəsindəki fokusun saxlanılıb-saxlanılmayacağı"
+
+#: ../data/preferences_dialog.ui.h:55
+msgid "Pad the number of digits in the disc field to:"
+msgstr "Disk sahəsindəki rəqəmlərin sayını buna tamamla:"
+
+#: ../data/preferences_dialog.ui.h:56 ../data/org.gnome.EasyTAG.gschema.xml.h:84
+msgid "Whether the disc number tag field should be padded with leading zeroes"
+msgstr "Disk nömrəsi teq sahəsinin qabağına sıfırlar əlavə edilib-edilməyəcəyi"
+
+#: ../data/preferences_dialog.ui.h:57
+msgid "Pad the number of digits in the track field to:"
+msgstr "Trek sahəsindəki rəqəmlərin sayını buna tamamla:"
+
+#: ../data/preferences_dialog.ui.h:58 ../data/org.gnome.EasyTAG.gschema.xml.h:90
+msgid "Whether the track number tag field should be padded with leading zeroes"
+msgstr "Trek nömrəsi teq sahəsinin qabağına sıfırlar əlavə edilib-edilməyəcəyi"
+
+#: ../data/preferences_dialog.ui.h:59
+msgid "Splitting"
+msgstr "Bölmə"
+
+#: ../data/preferences_dialog.ui.h:60
+msgid "For Vorbis tags, selected fields will be split at dashes and saved as separate tags"
+msgstr "Vorbis teqlərində seçilmiş sahələr tirelərdən bölünəcək və ayrıca teqlər kimi saxlanılacaq"
+
+#: ../data/preferences_dialog.ui.h:62 ../data/org.gnome.EasyTAG.gschema.xml.h:186
+msgid "Whether to split title fields at a “ - ” separator in Ogg comments"
+msgstr "Ogg şərhlərində başlıq sahələrinin “ - ” ayırıcısından bölünüb-bölünməyəcəyi"
+
+#: ../data/preferences_dialog.ui.h:64 ../data/org.gnome.EasyTAG.gschema.xml.h:188
+msgid "Whether to split artist fields at a “ - ” separator in Ogg comments"
+msgstr "Ogg şərhlərində ifaçı sahələrinin “ - ” ayırıcısından bölünüb-bölünməyəcəyi"
+
+#: ../data/preferences_dialog.ui.h:66 ../data/org.gnome.EasyTAG.gschema.xml.h:190
+msgid "Whether to split album fields at a “ - ” separator in Ogg comments"
+msgstr "Ogg şərhlərində albom sahələrinin “ - ” ayırıcısından bölünüb-bölünməyəcəyi"
+
+#: ../data/preferences_dialog.ui.h:68 ../data/org.gnome.EasyTAG.gschema.xml.h:192
+msgid "Whether to split genre fields at a “ - ” separator in Ogg comments"
+msgstr "Ogg şərhlərində janr sahələrinin “ - ” ayırıcısından bölünüb-bölünməyəcəyi"
+
+#: ../data/preferences_dialog.ui.h:70 ../data/org.gnome.EasyTAG.gschema.xml.h:194
+msgid "Whether to split comment fields at a “ - ” separator in Ogg comments"
+msgstr "Ogg şərhlərində şərh sahələrinin “ - ” ayırıcısından bölünüb-bölünməyəcəyi"
+
+#: ../data/preferences_dialog.ui.h:72 ../data/org.gnome.EasyTAG.gschema.xml.h:196
+msgid "Whether to split composer fields at a “ - ” separator in Ogg comments"
+msgstr "Ogg şərhlərində bəstəkar sahələrinin “ - ” ayırıcısından bölünüb-bölünməyəcəyi"
+
+#: ../data/preferences_dialog.ui.h:73
+msgid "Original artist"
+msgstr "Orijinal ifaçı"
+
+#: ../data/preferences_dialog.ui.h:74 ../data/org.gnome.EasyTAG.gschema.xml.h:198
+msgid "Whether to split original artist fields at a “ - ” separator in Ogg comments"
+msgstr "Ogg şərhlərində orijinal ifaçı sahələrinin “ - ” ayırıcısından bölünüb-bölünməyəcəyi"
+
+#: ../data/preferences_dialog.ui.h:75
+msgid "Tags"
+msgstr "Teqlər"
+
+#: ../data/preferences_dialog.ui.h:76 ../data/org.gnome.EasyTAG.gschema.xml.h:51
+msgid "Strip ID3 tags if all ID3 tags are empty"
+msgstr "Bütün ID3 teqləri boşdursa, ID3 teqlərini sil"
+
+#: ../data/preferences_dialog.ui.h:77 ../data/org.gnome.EasyTAG.gschema.xml.h:52
+msgid "Whether to remove the ID3 tag from the audio file if all the individual tag fields are empty"
+msgstr "Bütün teq sahələri boş olanda ID3 teqinin səs faylından silinib-silinməyəcəyi"
+
+#: ../data/preferences_dialog.ui.h:78
+msgid "Non-standard encoding for reading ID3 tags:"
+msgstr "ID3 teqlərini oxumaq üçün qeyri-standart kodlaşdırma:"
+
+#: ../data/preferences_dialog.ui.h:79 ../data/org.gnome.EasyTAG.gschema.xml.h:50
+msgid "Whether to use a non-standard character encoding when reading ID3 tags"
+msgstr "ID3 teqləri oxunanda qeyri-standart simvol kodlaşdırmasından istifadə edilib-edilməyəcəyi"
+
+#: ../data/preferences_dialog.ui.h:80 ../data/org.gnome.EasyTAG.gschema.xml.h:60
+msgid "Choose the character set to be used when reading ID3v1 and ID3v2 tags"
+msgstr "ID3v1 və ID3v2 teqləri oxunanda istifadə ediləcək simvol dəstini seçin"
+
+#: ../data/preferences_dialog.ui.h:81
+msgid "ID3v2"
+msgstr "ID3v2"
+
+#: ../data/preferences_dialog.ui.h:82
+msgid "Write ID3v2 tag"
+msgstr "ID3v2 teqini yaz"
+
+#: ../data/preferences_dialog.ui.h:83 ../data/org.gnome.EasyTAG.gschema.xml.h:62
+msgid "Whether to write ID3v2 tags when writing ID3 tags into audio files"
+msgstr "ID3 teqləri səs fayllarına yazılanda ID3v2 teqlərinin yazılıb-yazılmayacağı"
+
+#: ../data/preferences_dialog.ui.h:84
+msgid "Version:"
+msgstr "Versiya:"
+
+#: ../data/preferences_dialog.ui.h:85
+msgid ""
+"Select the ID3v2 tag version to write:\n"
+"• ID3v2.3 is written using id3lib,\n"
+"• ID3v2.4 is written using libid3tag (recommended)"
+msgstr ""
+"Yazılacaq ID3v2 teq versiyasını seçin:\n"
+"• ID3v2.3 id3lib ilə yazılır,\n"
+"• ID3v2.4 libid3tag ilə yazılır (tövsiyə olunur)"
+
+#: ../data/preferences_dialog.ui.h:88
+msgid "Character encoding:"
+msgstr "Simvol kodlaşdırması:"
+
+#: ../data/preferences_dialog.ui.h:89
+msgid "Unicode"
+msgstr "Unicode"
+
+#: ../data/preferences_dialog.ui.h:90
+msgid "Choose the Unicode character encoding to be used when writing ID3v2 tags"
+msgstr "ID3v2 teqləri yazılanda istifadə ediləcək Unicode simvol kodlaşdırmasını seçin"
+
+#: ../data/preferences_dialog.ui.h:92
+msgid "Override the standard Unicode character encoding to be used when writing ID3v2 tags"
+msgstr "ID3v2 teqləri yazılanda standart Unicode simvol kodlaşdırması əvəzinə başqasından istifadə et"
+
+#: ../data/preferences_dialog.ui.h:93
+msgid "When encoding conversion fails:"
+msgstr "Kodlaşdırmanı çevirmək mümkün olmayanda:"
+
+#: ../data/preferences_dialog.ui.h:94
+msgid "Report error"
+msgstr "Xətanı bildir"
+
+#: ../data/preferences_dialog.ui.h:95
+msgid "Display an error message when a character cannot be represented in the target character encoding and keep the original character"
+msgstr "Simvol hədəf simvol kodlaşdırmasında göstərilə bilməyəndə xəta mesajı göstər və ilkin simvolu saxla"
+
+#: ../data/preferences_dialog.ui.h:96
+msgid "Transliterate"
+msgstr "Transliterasiya et"
+
+#: ../data/preferences_dialog.ui.h:97
+msgid "Discard"
+msgstr "At"
+
+#: ../data/preferences_dialog.ui.h:98
+msgid "Automatically convert old ID3v2 tag versions"
+msgstr "Köhnə ID3v2 teq versiyalarını avtomatik çevir"
+
+#: ../data/preferences_dialog.ui.h:99 ../data/org.gnome.EasyTAG.gschema.xml.h:66
+msgid "Whether to convert ID3 tags written against old version of the specification, such as ID3v2.2, to newer ones, such as ID3v2.3 or ID3v2.4"
+msgstr "Spesifikasiyanın köhnə versiyası (məs. ID3v2.2) ilə yazılmış ID3 teqlərinin yeni versiyalara (məs. ID3v2.3 və ya ID3v2.4) çevrilib-çevrilməyəcəyi"
+
+#: ../data/preferences_dialog.ui.h:100
+msgid "Use CRC-32"
+msgstr "CRC-32-dən istifadə et"
+
+#: ../data/preferences_dialog.ui.h:101 ../data/org.gnome.EasyTAG.gschema.xml.h:70
+msgid "Whether to embed a CRC-32 checksum of the audio file data in ID3v2 tags"
+msgstr "Səs faylı verilənlərinin CRC-32 yoxlama cəminin ID3v2 teqlərinə yerləşdirilib-yerləşdirilməyəcəyi"
+
+#: ../data/preferences_dialog.ui.h:102 ../data/org.gnome.EasyTAG.gschema.xml.h:67
+msgid "Compress data in ID3v2 tags"
+msgstr "ID3v2 teqlərində verilənləri sıxışdır"
+
+#: ../data/preferences_dialog.ui.h:103 ../data/org.gnome.EasyTAG.gschema.xml.h:68
+msgid "Whether to compress data in ID3v2 tags"
+msgstr "ID3v2 teqlərində verilənlərin sıxışdırılıb-sıxışdırılmayacağı"
+
+#: ../data/preferences_dialog.ui.h:104 ../data/org.gnome.EasyTAG.gschema.xml.h:71
+msgid "Use text-only genre in ID3v2 tags"
+msgstr "ID3v2 teqlərində yalnız mətn olan janrdan istifadə et"
+
+#: ../data/preferences_dialog.ui.h:105 ../data/org.gnome.EasyTAG.gschema.xml.h:72
+msgid "Whether to use only a string, and not the integer-base ID3v1 genre field, when writing a genre field to ID3v2 tags"
+msgstr "Janr sahəsi ID3v2 teqlərinə yazılanda ID3v1-in tam ədəd əsaslı janr sahəsi əvəzinə yalnız sətirdən istifadə edilib-edilməyəcəyi"
+
+#: ../data/preferences_dialog.ui.h:106
+msgid "ID3v1"
+msgstr "ID3v1"
+
+#: ../data/preferences_dialog.ui.h:107
+msgid "Write ID3v1 tag"
+msgstr "ID3v1 teqini yaz"
+
+#: ../data/preferences_dialog.ui.h:108 ../data/org.gnome.EasyTAG.gschema.xml.h:54
+msgid "Whether to write ID3v1 tags when writing ID3 tags into audio files"
+msgstr "ID3 teqləri səs fayllarına yazılanda ID3v1 teqlərinin yazılıb-yazılmayacağı"
+
+#: ../data/preferences_dialog.ui.h:109
+msgid "Choose the character set to be used when writing ID3v1 tag"
+msgstr "ID3v1 teqi yazılanda istifadə ediləcək simvol dəstini seçin"
+
+#: ../data/preferences_dialog.ui.h:110
+msgid "ID3 Tags"
+msgstr "ID3 teqləri"
+
+#: ../data/preferences_dialog.ui.h:111
+msgid "Character Conversion"
+msgstr "Simvolların çevrilməsi"
+
+#. Translators: a section header in the Scanner section of the preferences dialog.
+#: ../data/preferences_dialog.ui.h:113
+msgid "Fill Tag Scanner"
+msgstr "Teq doldurma skaneri"
+
+#: ../data/preferences_dialog.ui.h:115
+#, no-c-format
+msgid "Convert underscores and ‘%20’ to spaces"
+msgstr "Alt xətləri və “%20” ardıcıllıqlarını boşluğa çevir"
+
+#: ../data/preferences_dialog.ui.h:117
+#, no-c-format
+msgid "Convert spaces and ‘%20’ to underscores"
+msgstr "Boşluqları və “%20” ardıcıllıqlarını alt xəttə çevir"
+
+#: ../data/preferences_dialog.ui.h:118
+msgid "No conversion"
+msgstr "Çevirmə yoxdur"
+
+#. Translators: a section header in the Scanner section of the preferences dialog.
+#: ../data/preferences_dialog.ui.h:120
+msgid "Rename File and Directory Scanner"
+msgstr "Fayl və kataloq adı dəyişmə skaneri"
+
+#: ../data/preferences_dialog.ui.h:121 ../data/scan_dialog.ui.h:91 ../data/org.gnome.EasyTAG.gschema.xml.h:133 ../src/tag_area.c:894
+msgid "Remove spaces"
+msgstr "Boşluqları sil"
+
+#. Translators: a section header in the Scanner section of the preferences dialog.
+#: ../data/preferences_dialog.ui.h:123
+msgid "Process Fields Scanner"
+msgstr "Sahə emalı skaneri"
+
+#: ../data/preferences_dialog.ui.h:124
+msgid "Upper-case the first letters of all words"
+msgstr "Bütün sözlərin birinci hərfini böyüt"
+
+#: ../data/preferences_dialog.ui.h:125 ../data/org.gnome.EasyTAG.gschema.xml.h:130
+msgid "Whether to upper-case the first letter of all words, including prepositions and other short words such as “feat.”, when processing tag fields"
+msgstr "Teq sahələri emal ediləndə ön qoşmalar və “feat.” kimi qısa sözlər daxil olmaqla bütün sözlərin birinci hərfinin böyüdülüb-böyüdülməyəcəyi"
+
+#: ../data/preferences_dialog.ui.h:126
+msgid "Fields"
+msgstr "Sahələr"
+
+#: ../data/preferences_dialog.ui.h:127
+msgid "Overwrite fields when scanning tags"
+msgstr "Teqləri skan edəndə sahələrin üzərinə yaz"
+
+#: ../data/preferences_dialog.ui.h:128 ../data/org.gnome.EasyTAG.gschema.xml.h:99
+msgid "Whether to overwrite the tag field values when filling tags. Otherwise, only blank tag fields will be filled"
+msgstr "Teqlər doldurulanda teq sahəsi qiymətlərinin üzərinə yazılıb-yazılmayacağı. Əks halda yalnız boş teq sahələri doldurulacaq"
+
+#: ../data/preferences_dialog.ui.h:129
+msgid "Set this text as default comment:"
+msgstr "Bu mətni standart şərh kimi təyin et:"
+
+#: ../data/preferences_dialog.ui.h:130 ../data/org.gnome.EasyTAG.gschema.xml.h:101
+msgid "Whether to set the comment tag field to the provided default value when filling tags"
+msgstr "Teqlər doldurulanda şərh teq sahəsinin verilmiş standart qiymətə təyin edilib-edilməyəcəyi"
+
+#: ../data/preferences_dialog.ui.h:131
+msgid "Use CRC-32 as the default comment (for files with ID3 tags only)"
+msgstr "CRC-32-dən standart şərh kimi istifadə et (yalnız ID3 teqli fayllar üçün)"
+
+#: ../data/preferences_dialog.ui.h:132 ../data/org.gnome.EasyTAG.gschema.xml.h:105
+msgid "Whether to use the CRC-32 of the audio file data as the default comment, for files with ID3 tags only"
+msgstr "Yalnız ID3 teqli fayllar üçün səs faylı verilənlərinin CRC-32 cəmindən standart şərh kimi istifadə edilib-edilməyəcəyi"
+
+#: ../data/preferences_dialog.ui.h:133
+msgid "Scanner"
+msgstr "Skaner"
+
+#: ../data/preferences_dialog.ui.h:134
+msgid "Automatic Search Servers"
+msgstr "Avtomatik axtarış serverləri"
+
+#: ../data/preferences_dialog.ui.h:135
+msgid "Host:"
+msgstr "Host:"
+
+#: ../data/preferences_dialog.ui.h:136
+msgid "Port:"
+msgstr "Port:"
+
+#: ../data/preferences_dialog.ui.h:137
+msgid "CGI Path:"
+msgstr "CGI yolu:"
+
+#: ../data/preferences_dialog.ui.h:138
+msgid "Manual Search Server"
+msgstr "Əl ilə axtarış serveri"
+
+#: ../data/preferences_dialog.ui.h:139
+msgid "Results List"
+msgstr "Nəticələr siyahısı"
+
+#: ../data/preferences_dialog.ui.h:140
+msgid "Select corresponding file (according to position or DLM if activated below)"
+msgstr "Uyğun faylı seç (mövqeyə və ya aşağıda aktivdirsə, DLM-ə görə)"
+
+#: ../data/preferences_dialog.ui.h:141 ../data/org.gnome.EasyTAG.gschema.xml.h:26
+msgid "Whether to select the file in the file list which matches the position in the CDDB results list"
+msgstr "Fayl siyahısında CDDB nəticələri siyahısındakı mövqeyə uyğun faylın seçilib-seçilməyəcəyi"
+
+#: ../data/preferences_dialog.ui.h:142
+msgid "Use the Levenshtein algorithm (DLM) to match results (using title) with audio files (using filename)"
+msgstr "Nəticələri (başlığa görə) səs faylları ilə (fayl adına görə) uyğunlaşdırmaq üçün Levenşteyn alqoritmindən (DLM) istifadə et"
+
+#: ../data/preferences_dialog.ui.h:144
+msgid "CDDB"
+msgstr "CDDB"
+
+#: ../data/preferences_dialog.ui.h:145
+msgid "Confirmation"
+msgstr "Təsdiq"
+
+#: ../data/preferences_dialog.ui.h:146 ../data/org.gnome.EasyTAG.gschema.xml.h:106
+msgid "Confirm before writing tags"
+msgstr "Teqləri yazmazdan əvvəl təsdiq istə"
+
+#: ../data/preferences_dialog.ui.h:147 ../data/org.gnome.EasyTAG.gschema.xml.h:107
+msgid "Whether to ask for confirmation from the user before writing tags to audio files"
+msgstr "Teqlər səs fayllarına yazılmazdan əvvəl istifadəçidən təsdiq istənilib-istənilməyəcəyi"
+
+#: ../data/preferences_dialog.ui.h:148 ../data/org.gnome.EasyTAG.gschema.xml.h:108
+msgid "Confirm before renaming a file"
+msgstr "Faylın adını dəyişməzdən əvvəl təsdiq istə"
+
+#: ../data/preferences_dialog.ui.h:149 ../data/org.gnome.EasyTAG.gschema.xml.h:109
+msgid "Whether to ask for confirmation from the user before renaming a file"
+msgstr "Faylın adı dəyişdirilməzdən əvvəl istifadəçidən təsdiq istənilib-istənilməyəcəyi"
+
+#: ../data/preferences_dialog.ui.h:150 ../data/org.gnome.EasyTAG.gschema.xml.h:112
+msgid "Confirm before deleting a file"
+msgstr "Faylı silməzdən əvvəl təsdiq istə"
+
+#: ../data/preferences_dialog.ui.h:151 ../data/org.gnome.EasyTAG.gschema.xml.h:113
+msgid "Whether to ask for confirmation from the user before deleting a file"
+msgstr "Fayl silinməzdən əvvəl istifadəçidən təsdiq istənilib-istənilməyəcəyi"
+
+#: ../data/preferences_dialog.ui.h:152 ../data/org.gnome.EasyTAG.gschema.xml.h:110
+msgid "Confirm before writing a playlist"
+msgstr "Pleylisti yazmazdan əvvəl təsdiq istə"
+
+#: ../data/preferences_dialog.ui.h:153 ../data/org.gnome.EasyTAG.gschema.xml.h:111
+msgid "Whether to ask for confirmation from the user before writing a playlist"
+msgstr "Pleylist yazılmazdan əvvəl istifadəçidən təsdiq istənilib-istənilməyəcəyi"
+
+#: ../data/preferences_dialog.ui.h:154 ../data/org.gnome.EasyTAG.gschema.xml.h:114
+msgid "Confirm before losing unsaved changes to files"
+msgstr "Fayllardakı saxlanılmamış dəyişikliklər itməzdən əvvəl təsdiq istə"
+
+#: ../data/preferences_dialog.ui.h:155 ../data/org.gnome.EasyTAG.gschema.xml.h:115
+msgid "Whether to ask for confirmation from the user before performing an operation that would lose unsaved changes on files"
+msgstr "Fayllardakı saxlanılmamış dəyişikliklərin itməsinə səbəb olan əməliyyatdan əvvəl istifadəçidən təsdiq istənilib-istənilməyəcəyi"
+
+#: ../data/preferences_dialog.ui.h:156
+msgid "Scanner Dialog"
+msgstr "Skaner dialoqu"
+
+#: ../data/preferences_dialog.ui.h:157
+msgid "Show the scanner dialog on startup"
+msgstr "Başlanğıcda skaner dialoqunu göstər"
+
+#: ../data/preferences_dialog.ui.h:158 ../data/org.gnome.EasyTAG.gschema.xml.h:182
+msgid "Whether to show the scanner window on application startup"
+msgstr "Tətbiq başlayanda skaner pəncərəsinin göstərilib-göstərilməyəcəyi"
+
+#: ../data/preferences_dialog.ui.h:159
+msgid "Application"
+msgstr "Tətbiq"
+
+#: ../data/scan_dialog.ui.h:1
+msgid "Tag and Filename Scan"
+msgstr "Teq və fayl adı skaneri"
+
+#: ../data/scan_dialog.ui.h:2
+msgid "Select or type in a mask using codes (see Legend) to parse filename and directory. Used to fill in tag fields"
+msgstr "Fayl adını və kataloqu təhlil etmək üçün kodlarla (izahata baxın) maska seçin və ya yazın. Teq sahələrini doldurmaq üçün istifadə olunur"
+
+#: ../data/scan_dialog.ui.h:3
+msgid "Fill tag preview"
+msgstr "Teq doldurma önbaxışı"
+
+#: ../data/scan_dialog.ui.h:4
+msgid "Mask Editor"
+msgstr "Maska redaktoru"
+
+#: ../data/scan_dialog.ui.h:5
+msgid "Create a new mask"
+msgstr "Yeni maska yarat"
+
+#: ../data/scan_dialog.ui.h:6
+msgid "Move the selected mask up"
+msgstr "Seçilmiş maskanı yuxarı köçür"
+
+#: ../data/scan_dialog.ui.h:7
+msgid "Move the selected mask down"
+msgstr "Seçilmiş maskanı aşağı köçür"
+
+#: ../data/scan_dialog.ui.h:8
+msgid "Duplicate the selected mask"
+msgstr "Seçilmiş maskanın surətini çıxar"
+
+#: ../data/scan_dialog.ui.h:9
+msgid "Add default masks"
+msgstr "Standart maskaları əlavə et"
+
+#: ../data/scan_dialog.ui.h:10
+msgid "Remove the selected mask"
+msgstr "Seçilmiş maskanı sil"
+
+#: ../data/scan_dialog.ui.h:11
+msgid "Save masks"
+msgstr "Maskaları saxla"
+
+#: ../data/scan_dialog.ui.h:12
+msgid "Legend"
+msgstr "İzahat"
+
+#: ../data/scan_dialog.ui.h:14
+#, no-c-format
+msgid "%a: artist"
+msgstr "%a: ifaçı"
+
+#: ../data/scan_dialog.ui.h:16
+#, no-c-format
+msgid "%z: album artist"
+msgstr "%z: albomun ifaçısı"
+
+#: ../data/scan_dialog.ui.h:18
+#, no-c-format
+msgid "%b: album"
+msgstr "%b: albom"
+
+#: ../data/scan_dialog.ui.h:20
+#, no-c-format
+msgid "%c: comment"
+msgstr "%c: şərh"
+
+#: ../data/scan_dialog.ui.h:22
+#, no-c-format
+msgid "%p: composer"
+msgstr "%p: bəstəkar"
+
+#: ../data/scan_dialog.ui.h:24
+#, no-c-format
+msgid "%r: copyright"
+msgstr "%r: müəllif hüququ"
+
+#: ../data/scan_dialog.ui.h:26
+#, no-c-format
+msgid "%d: disc number"
+msgstr "%d: disk nömrəsi"
+
+#: ../data/scan_dialog.ui.h:28
+#, no-c-format
+msgid "%e: encoded by"
+msgstr "%e: kodlaşdıran"
+
+#: ../data/scan_dialog.ui.h:30
+#, no-c-format
+msgid "%g: genre"
+msgstr "%g: janr"
+
+#: ../data/scan_dialog.ui.h:32
+#, no-c-format
+msgid "%i: ignored"
+msgstr "%i: nəzərə alınmır"
+
+#: ../data/scan_dialog.ui.h:34
+#, no-c-format
+msgid "%l: number of tracks"
+msgstr "%l: treklərin sayı"
+
+#: ../data/scan_dialog.ui.h:36
+#, no-c-format
+msgid "%o: original artist"
+msgstr "%o: orijinal ifaçı"
+
+#: ../data/scan_dialog.ui.h:38
+#, no-c-format
+msgid "%n: track number"
+msgstr "%n: trek nömrəsi"
+
+#: ../data/scan_dialog.ui.h:40
+#, no-c-format
+msgid "%t: title"
+msgstr "%t: başlıq"
+
+#: ../data/scan_dialog.ui.h:42
+#, no-c-format
+msgid "%u: URL"
+msgstr "%u: URL"
+
+#: ../data/scan_dialog.ui.h:44
+#, no-c-format
+msgid "%x: number of discs"
+msgstr "%x: disklərin sayı"
+
+#: ../data/scan_dialog.ui.h:46
+#, no-c-format
+msgid "%y: year"
+msgstr "%y: il"
+
+#: ../data/scan_dialog.ui.h:47
+msgid "Fill Tag"
+msgstr "Teqi doldur"
+
+#: ../data/scan_dialog.ui.h:48
+msgid "Prefix mask with current directory"
+msgstr "Maskanın əvvəlinə cari kataloqu əlavə et"
+
+#: ../data/scan_dialog.ui.h:49
+msgid ""
+"Select or type in a mask using codes (see Legend) to parse tag fields. Used to rename the file.\n"
+"Use ‘/’ to make directories. If the first character is ‘/’, it is an absolute path, otherwise it is relative to the old path"
+msgstr ""
+"Teq sahələrini təhlil etmək üçün kodlarla (izahata baxın) maska seçin və ya yazın. Faylın adını dəyişmək üçün istifadə olunur.\n"
+"Kataloq yaratmaq üçün “/” işarəsindən istifadə edin. Birinci simvol “/” olarsa, yol mütləqdir, əks halda köhnə yola nisbətən götürülür"
+
+#: ../data/scan_dialog.ui.h:51
+msgid "Rename file preview"
+msgstr "Faylın yeni adının önbaxışı"
+
+#. Only filename changed
+#: ../data/scan_dialog.ui.h:52 ../src/easytag.c:571
+msgid "Rename File"
+msgstr "Faylın adını dəyiş"
+
+#: ../data/scan_dialog.ui.h:53
+msgid "Tag Fields"
+msgstr "Teq sahələri"
+
+#: ../data/scan_dialog.ui.h:55
+msgid "Process filename"
+msgstr "Fayl adını emal et"
+
+#: ../data/scan_dialog.ui.h:57
+msgid "Process title field"
+msgstr "Başlıq sahəsini emal et"
+
+#: ../data/scan_dialog.ui.h:59
+msgid "Process artist field"
+msgstr "İfaçı sahəsini emal et"
+
+#: ../data/scan_dialog.ui.h:61
+msgid "Process album artist field"
+msgstr "Albomun ifaçısı sahəsini emal et"
+
+#: ../data/scan_dialog.ui.h:63
+msgid "Process album field"
+msgstr "Albom sahəsini emal et"
+
+#: ../data/scan_dialog.ui.h:65
+msgid "Process genre field"
+msgstr "Janr sahəsini emal et"
+
+#: ../data/scan_dialog.ui.h:67
+msgid "Process comment field"
+msgstr "Şərh sahəsini emal et"
+
+#: ../data/scan_dialog.ui.h:69
+msgid "Process composer field"
+msgstr "Bəstəkar sahəsini emal et"
+
+#: ../data/scan_dialog.ui.h:70
+msgid "Orig. Artist"
+msgstr "Orij. ifaçı"
+
+#: ../data/scan_dialog.ui.h:71
+msgid "Process original artist field"
+msgstr "Orijinal ifaçı sahəsini emal et"
+
+#: ../data/scan_dialog.ui.h:73
+msgid "Process copyright field"
+msgstr "Müəllif hüququ sahəsini emal et"
+
+#: ../data/scan_dialog.ui.h:75
+msgid "Process URL field"
+msgstr "URL sahəsini emal et"
+
+#: ../data/scan_dialog.ui.h:77
+msgid "Process encoded-by field"
+msgstr "Kodlaşdıran sahəsini emal et"
+
+#: ../data/scan_dialog.ui.h:78
+msgid "Capitalization"
+msgstr "Böyük-kiçik hərflər"
+
+#: ../data/scan_dialog.ui.h:79
+msgid "Capitalize all"
+msgstr "Hamısını böyüt"
+
+#: ../data/scan_dialog.ui.h:80
+msgid "Whether to upper-case all characters of the tag when processing tag fields"
+msgstr "Teq sahələri emal ediləndə teqin bütün hərflərinin böyüdülüb-böyüdülməyəcəyi"
+
+#: ../data/scan_dialog.ui.h:81
+msgid "Lowercase all"
+msgstr "Hamısını kiçilt"
+
+#: ../data/scan_dialog.ui.h:82
+msgid "Whether to lower-case all characters of the tag when processing tag fields"
+msgstr "Teq sahələri emal ediləndə teqin bütün hərflərinin kiçildilib-kiçildilməyəcəyi"
+
+#: ../data/scan_dialog.ui.h:83
+msgid "Capitalize first letter"
+msgstr "Birinci hərfi böyüt"
+
+#: ../data/scan_dialog.ui.h:84
+msgid "Whether to upper-case the first letter of the tag when processing tag fields"
+msgstr "Teq sahələri emal ediləndə teqin birinci hərfinin böyüdülüb-böyüdülməyəcəyi"
+
+#: ../data/scan_dialog.ui.h:85
+msgid "Capitalize the first letter of each word"
+msgstr "Hər sözün birinci hərfini böyüt"
+
+#: ../data/scan_dialog.ui.h:86
+msgid "Whether to upper-case the first letter of each word when processing tag fields"
+msgstr "Teq sahələri emal ediləndə hər sözün birinci hərfinin böyüdülüb-böyüdülməyəcəyi"
+
+#: ../data/scan_dialog.ui.h:87
+msgid "Detect Roman numerals"
+msgstr "Rum rəqəmlərini tap"
+
+#: ../data/scan_dialog.ui.h:88 ../data/org.gnome.EasyTAG.gschema.xml.h:132
+msgid "Whether to detect Roman numerals when applying upper-case conversions while processing tag fields"
+msgstr "Teq sahələri emal edilərkən hərflər böyüdüləndə Rum rəqəmlərinin tapılıb-tapılmayacağı"
+
+#: ../data/scan_dialog.ui.h:89
+msgid "Do not change capitalization"
+msgstr "Böyük-kiçik hərfləri dəyişmə"
+
+#: ../data/scan_dialog.ui.h:90
+msgid "Spaces Conversions"
+msgstr "Boşluqların çevrilməsi"
+
+#: ../data/scan_dialog.ui.h:92 ../data/org.gnome.EasyTAG.gschema.xml.h:134
+msgid "Whether to remove all spaces when processing tag fields"
+msgstr "Teq sahələri emal ediləndə bütün boşluqların silinib-silinməyəcəyi"
+
+#: ../data/scan_dialog.ui.h:93
+msgid "Insert a space before uppercase letters"
+msgstr "Böyük hərflərdən əvvəl boşluq daxil et"
+
+#: ../data/scan_dialog.ui.h:94 ../data/org.gnome.EasyTAG.gschema.xml.h:136
+msgid "Whether to insert spaces before capital letters when processing tag fields"
+msgstr "Teq sahələri emal ediləndə böyük hərflərdən əvvəl boşluq daxil edilib-edilməyəcəyi"
+
+#: ../data/scan_dialog.ui.h:95
+msgid "Remove duplicate spaces and underscores"
+msgstr "Təkrarlanan boşluqları və alt xətləri sil"
+
+#: ../data/scan_dialog.ui.h:96 ../data/org.gnome.EasyTAG.gschema.xml.h:138
+msgid "Whether to remove duplicate spaces and underscores when processing tag fields"
+msgstr "Teq sahələri emal ediləndə təkrarlanan boşluqların və alt xətlərin silinib-silinməyəcəyi"
+
+#: ../data/scan_dialog.ui.h:97
+msgid "Do not change word separators"
+msgstr "Söz ayırıcılarını dəyişmə"
+
+#: ../data/scan_dialog.ui.h:98
+msgid "Character Conversions"
+msgstr "Simvolların çevrilməsi"
+
+#: ../data/scan_dialog.ui.h:100 ../src/tag_area.c:850
+#, no-c-format
+msgid "Convert ‘_’ and ‘%20’ to spaces"
+msgstr "“_” və “%20” ardıcıllıqlarını boşluğa çevir"
+
+#: ../data/scan_dialog.ui.h:102
+#, no-c-format
+msgid "The underscore character or the string ‘%20’ is replaced by one space. Example, before: ‘Text%20In%20An_Entry‘, after: ‘Text In An Entry’"
+msgstr "Alt xətt simvolu və ya “%20” sətri bir boşluqla əvəz edilir. Məsələn, əvvəl: “Text%20In%20An_Entry”, sonra: “Text In An Entry”"
+
+#: ../data/scan_dialog.ui.h:103 ../src/tag_area.c:856
+msgid "Convert spaces to underscores"
+msgstr "Boşluqları alt xəttə çevir"
+
+#: ../data/scan_dialog.ui.h:104
+msgid "The space character is replaced by one underscore character. Example, before: ‘Text In An Entry’, after: ‘Text_In_An_Entry’"
+msgstr "Boşluq simvolu bir alt xətt simvolu ilə əvəz edilir. Məsələn, əvvəl: “Text In An Entry”, sonra: “Text_In_An_Entry”"
+
+#: ../data/scan_dialog.ui.h:105
+msgid "Convert:"
+msgstr "Çevir:"
+
+#: ../data/scan_dialog.ui.h:106
+msgid "Replace a string by another one. Note that the search is case sensitive"
+msgstr "Bir sətri başqası ilə əvəz et. Axtarışın registrə həssas olduğunu nəzərə alın"
+
+#: ../data/scan_dialog.ui.h:107
+msgid "to: "
+msgstr "buna: "
+
+#: ../data/scan_dialog.ui.h:108
+msgid "Do not convert"
+msgstr "Çevirmə"
+
+#: ../data/scan_dialog.ui.h:110
+msgid "Show / Hide Masks Editor"
+msgstr "Maska redaktorunu göstər / gizlət"
+
+#: ../data/scan_dialog.ui.h:111
+msgid "Show / Hide Legend"
+msgstr "İzahatı göstər / gizlət"
+
+#: ../data/scan_dialog.ui.h:112
+msgid "Scanner Preferences"
+msgstr "Skaner seçimləri"
+
+#: ../data/scan_dialog.ui.h:114
+msgid "Scan Files"
+msgstr "Faylları skan et"
+
+#: ../data/scan_dialog.ui.h:115
+msgid "Scan selected files"
+msgstr "Seçilmiş faylları skan et"
+
+#: ../data/search_dialog.ui.h:1
+msgid "Find Files"
+msgstr "Faylları tap"
+
+#: ../data/search_dialog.ui.h:2
+msgid "Search:"
+msgstr "Axtar:"
+
+#: ../data/search_dialog.ui.h:3
+msgid "Type the text to search for in the file list, or leave the field empty to display all files"
+msgstr "Fayl siyahısında axtarılacaq mətni yazın və ya bütün faylları göstərmək üçün sahəni boş saxlayın"
+
+#: ../data/search_dialog.ui.h:4
+msgid "_Find"
+msgstr "_Tap"
+
+#: ../data/search_dialog.ui.h:5
+msgid "In:"
+msgstr "Harada:"
+
+#. This option is for the previous
+#: ../data/search_dialog.ui.h:7
+msgid "the Filename"
+msgstr "Fayl adı"
+
+#. This option is for the previous
+#: ../data/search_dialog.ui.h:9
+msgid "the Tag"
+msgstr "Teq"
+
+#: ../data/search_dialog.ui.h:10
+msgid "Case sensitive"
+msgstr "Registrə həssas"
+
+#: ../data/search_dialog.ui.h:17
+msgid "CD"
+msgstr "CD"
+
+#: ../data/tag_area.ui.h:1 ../src/tag_area.c:2991
+msgid "Tag"
+msgstr "Teq"
+
+#: ../data/tag_area.ui.h:2
+msgid "Title:"
+msgstr "Başlıq:"
+
+#: ../data/tag_area.ui.h:3
+msgid "Tag selected files with this title"
+msgstr "Seçilmiş fayllara bu başlığı yaz"
+
+#: ../data/tag_area.ui.h:4
+msgid "Artist:"
+msgstr "İfaçı:"
+
+#: ../data/tag_area.ui.h:5
+msgid "Tag selected files with this artist"
+msgstr "Seçilmiş fayllara bu ifaçını yaz"
+
+#: ../data/tag_area.ui.h:6
+msgid "Album artist:"
+msgstr "Albomun ifaçısı:"
+
+#: ../data/tag_area.ui.h:7
+msgid "Tag selected files with this album artist"
+msgstr "Seçilmiş fayllara bu albom ifaçısını yaz"
+
+#: ../data/tag_area.ui.h:8
+msgid "Album:"
+msgstr "Albom:"
+
+#: ../data/tag_area.ui.h:9
+msgid "Tag selected files with this album name"
+msgstr "Seçilmiş fayllara bu albom adını yaz"
+
+#: ../data/tag_area.ui.h:10
+msgid "CD:"
+msgstr "CD:"
+
+#: ../data/tag_area.ui.h:11
+msgid "Tag selected files with this disc number"
+msgstr "Seçilmiş fayllara bu disk nömrəsini yaz"
+
+#: ../data/tag_area.ui.h:12
+msgid "Year:"
+msgstr "İl:"
+
+#: ../data/tag_area.ui.h:13
+msgid "Tag selected files with this year"
+msgstr "Seçilmiş fayllara bu ili yaz"
+
+#: ../data/tag_area.ui.h:14
+msgid "Number selected tracks sequentially. Starts at 01 in each subdirectory"
+msgstr "Seçilmiş trekləri ardıcıl nömrələ. Hər alt kataloqda 01-dən başlayır"
+
+#: ../data/tag_area.ui.h:15
+msgid "Track #:"
+msgstr "Trek №:"
+
+#: ../data/tag_area.ui.h:16
+msgid "Set the number of files, in the same directory of the displayed file, to the selected tracks"
+msgstr "Göstərilən faylın kataloqundakı faylların sayını seçilmiş treklərə təyin et"
+
+#: ../data/tag_area.ui.h:17
+msgid "Tag selected files with this number of tracks"
+msgstr "Seçilmiş fayllara bu trek sayını yaz"
+
+#: ../data/tag_area.ui.h:18
+msgid "Genre:"
+msgstr "Janr:"
+
+#: ../data/tag_area.ui.h:19
+msgid "Comment:"
+msgstr "Şərh:"
+
+#: ../data/tag_area.ui.h:20
+msgid "Tag selected files with this comment"
+msgstr "Seçilmiş fayllara bu şərhi yaz"
+
+#: ../data/tag_area.ui.h:21
+msgid "Composer:"
+msgstr "Bəstəkar:"
+
+#: ../data/tag_area.ui.h:22
+msgid "Tag selected files with this composer"
+msgstr "Seçilmiş fayllara bu bəstəkarı yaz"
+
+#: ../data/tag_area.ui.h:23
+msgid "Orig. artist:"
+msgstr "Orij. ifaçı:"
+
+#: ../data/tag_area.ui.h:24
+msgid "Tag selected files with this original artist"
+msgstr "Seçilmiş fayllara bu orijinal ifaçını yaz"
+
+#: ../data/tag_area.ui.h:25
+msgid "Copyright:"
+msgstr "Müəllif hüququ:"
+
+#: ../data/tag_area.ui.h:26
+msgid "Tag selected files with this copyright"
+msgstr "Seçilmiş fayllara bu müəllif hüququnu yaz"
+
+#: ../data/tag_area.ui.h:27
+msgid "URL:"
+msgstr "URL:"
+
+#: ../data/tag_area.ui.h:28
+msgid "Tag selected files with this URL"
+msgstr "Seçilmiş fayllara bu URL-i yaz"
+
+#: ../data/tag_area.ui.h:29
+msgid "Encoded by:"
+msgstr "Kodlaşdıran:"
+
+#: ../data/tag_area.ui.h:30
+msgid "Tag selected files with this encoder name"
+msgstr "Seçilmiş fayllara bu kodlayıcı adını yaz"
+
+#: ../data/tag_area.ui.h:31
+msgid "Common"
+msgstr "Ümumi"
+
+#: ../data/tag_area.ui.h:32
+msgid "You can use drag and drop to add an image"
+msgstr "Şəkil əlavə etmək üçün sürüşdürüb buraxa bilərsiniz"
+
+#: ../data/tag_area.ui.h:33
+msgid "Add images to the tag"
+msgstr "Teqə şəkillər əlavə et"
+
+#: ../data/tag_area.ui.h:34
+msgid "Remove selected images from the tag"
+msgstr "Seçilmiş şəkilləri teqdən sil"
+
+#: ../data/tag_area.ui.h:35
+msgid "Save the selected images to files"
+msgstr "Seçilmiş şəkilləri fayllarda saxla"
+
+#: ../data/tag_area.ui.h:36
+msgid "Edit image properties"
+msgstr "Şəklin xüsusiyyətlərini redaktə et"
+
+#: ../data/tag_area.ui.h:37
+msgid "Tag selected files with these images"
+msgstr "Seçilmiş fayllara bu şəkilləri yaz"
+
+#: ../data/tag_area.ui.h:38 ../src/tag_area.c:3245 ../src/tag_area.c:3248
+msgid "Images"
+msgstr "Şəkillər"
+
+#: ../data/toolbar.ui.h:2
+msgid "First file"
+msgstr "Birinci fayl"
+
+#: ../data/toolbar.ui.h:3
+msgid "_Previous File"
+msgstr "_Əvvəlki fayl"
+
+#: ../data/toolbar.ui.h:4
+msgid "Previous file"
+msgstr "Əvvəlki fayl"
+
+#: ../data/toolbar.ui.h:6
+msgid "Next file"
+msgstr "Növbəti fayl"
+
+#: ../data/toolbar.ui.h:8
+msgid "Last file"
+msgstr "Sonuncu fayl"
+
+#: ../data/toolbar.ui.h:9
+msgid "_Show Scanner"
+msgstr "_Skaneri göstər"
+
+#: ../data/toolbar.ui.h:10
+msgid "Show scanner"
+msgstr "Skaneri göstər"
+
+#: ../data/toolbar.ui.h:12
+msgid "Remove tags"
+msgstr "Teqləri sil"
+
+#: ../data/toolbar.ui.h:13
+msgid "_Undo"
+msgstr "_Geri qaytar"
+
+#: ../data/toolbar.ui.h:14
+msgid "Undo for file"
+msgstr "Fayl üçün geri qaytar"
+
+#: ../data/toolbar.ui.h:15
+msgid "R_edo"
+msgstr "_Təkrarla"
+
+#: ../data/toolbar.ui.h:16
+msgid "Redo for file"
+msgstr "Fayl üçün təkrarla"
+
+#: ../data/toolbar.ui.h:18
+msgid "Save changes to selected files"
+msgstr "Seçilmiş fayllardakı dəyişiklikləri saxla"
+
+#: ../data/toolbar.ui.h:20
+msgid "Browse directory tree"
+msgstr "Kataloq ağacına bax"
+
+#: ../data/toolbar.ui.h:22
+msgid "Browse artists and albums"
+msgstr "İfaçılara və albomlara bax"
+
+#: ../data/toolbar.ui.h:24
+msgid "Invert file selection"
+msgstr "Fayl seçimini tərsinə çevir"
+
+#: ../data/toolbar.ui.h:26
+msgid "Search filenames and tags"
+msgstr "Fayl adlarında və teqlərdə axtar"
+
+#: ../data/toolbar.ui.h:27
+msgid "CDDB Search…"
+msgstr "CDDB axtarışı…"
+
+#: ../data/toolbar.ui.h:30
+msgid "Generate a playlist"
+msgstr "Pleylist yarat"
+
+#: ../data/toolbar.ui.h:32
+msgid "Stop the current action"
+msgstr "Cari gedişatı dayandır"
+
+#: ../data/org.gnome.EasyTAG.gschema.xml.h:1
+msgid "Load on startup"
+msgstr "Başlanğıcda yüklə"
+
+#: ../data/org.gnome.EasyTAG.gschema.xml.h:3
+msgid "Default path"
+msgstr "Standart yol"
+
+#: ../data/org.gnome.EasyTAG.gschema.xml.h:7
+msgid "Show hidden directories while browsing"
+msgstr "Baxış zamanı gizli kataloqları göstər"
+
+#: ../data/org.gnome.EasyTAG.gschema.xml.h:11
+msgid "CDDB server hostname for automatic search"
+msgstr "Avtomatik axtarış üçün CDDB serverinin host adı"
+
+#: ../data/org.gnome.EasyTAG.gschema.xml.h:12
+msgid "The CDDB server to use for the automatic search"
+msgstr "Avtomatik axtarış üçün istifadə ediləcək CDDB serveri"
+
+#: ../data/org.gnome.EasyTAG.gschema.xml.h:13
+msgid "CDDB server port for automatic search"
+msgstr "Avtomatik axtarış üçün CDDB serverinin portu"
+
+#: ../data/org.gnome.EasyTAG.gschema.xml.h:14
+msgid "The CDDB server port to use for the automatic search"
+msgstr "Avtomatik axtarış üçün istifadə ediləcək CDDB server portu"
+
+#: ../data/org.gnome.EasyTAG.gschema.xml.h:15
+msgid "CDDB server path for automatic search"
+msgstr "Avtomatik axtarış üçün CDDB serverinin yolu"
+
+#: ../data/org.gnome.EasyTAG.gschema.xml.h:16
+msgid "The CDDB server path to use for the automatic search"
+msgstr "Avtomatik axtarış üçün istifadə ediləcək CDDB server yolu"
+
+#: ../data/org.gnome.EasyTAG.gschema.xml.h:17
+msgid "CDDB server hostname for manual search"
+msgstr "Əl ilə axtarış üçün CDDB serverinin host adı"
+
+#: ../data/org.gnome.EasyTAG.gschema.xml.h:18
+msgid "The CDDB server to use for a manual search"
+msgstr "Əl ilə axtarış üçün istifadə ediləcək CDDB serveri"
+
+#: ../data/org.gnome.EasyTAG.gschema.xml.h:19
+msgid "CDDB server port for manual search"
+msgstr "Əl ilə axtarış üçün CDDB serverinin portu"
+
+#: ../data/org.gnome.EasyTAG.gschema.xml.h:20
+msgid "The CDDB server port to use for a manual search"
+msgstr "Əl ilə axtarış üçün istifadə ediləcək CDDB server portu"
+
+#: ../data/org.gnome.EasyTAG.gschema.xml.h:21
+msgid "CDDB server path for manual search"
+msgstr "Əl ilə axtarış üçün CDDB serverinin yolu"
+
+#: ../data/org.gnome.EasyTAG.gschema.xml.h:22
+msgid "The CDDB server path to use for a manual search"
+msgstr "Əl ilə axtarış üçün istifadə ediləcək CDDB server yolu"
+
+#: ../data/org.gnome.EasyTAG.gschema.xml.h:23
+msgid "Use DLM to match CDDB results to files"
+msgstr "CDDB nəticələrini fayllarla uyğunlaşdırmaq üçün DLM-dən istifadə et"
+
+#: ../data/org.gnome.EasyTAG.gschema.xml.h:25
+msgid "Select the file with the position which matches the position of the CDDB result"
+msgstr "Mövqeyi CDDB nəticəsinin mövqeyinə uyğun olan faylı seç"
+
+#: ../data/org.gnome.EasyTAG.gschema.xml.h:27
+msgid "Run the scanner on CDDB results"
+msgstr "Skaneri CDDB nəticələrində işə sal"
+
+#: ../data/org.gnome.EasyTAG.gschema.xml.h:29
+msgid "The fields to use in a manual CDDB search"
+msgstr "Əl ilə CDDB axtarışında istifadə ediləcək sahələr"
+
+#: ../data/org.gnome.EasyTAG.gschema.xml.h:30
+msgid "Which fields to search for matches of the returned CDDB results"
+msgstr "Qaytarılan CDDB nəticələrində uyğunluğun hansı sahələrdə axtarılacağı"
+
+#: ../data/org.gnome.EasyTAG.gschema.xml.h:31
+msgid "The categories to use in a CDDB search"
+msgstr "CDDB axtarışında istifadə ediləcək kateqoriyalar"
+
+#: ../data/org.gnome.EasyTAG.gschema.xml.h:32
+msgid "Which categories to search for matches in the returned CDDB results"
+msgstr "Qaytarılan CDDB nəticələrində uyğunluğun hansı kateqoriyalarda axtarılacağı"
+
+#: ../data/org.gnome.EasyTAG.gschema.xml.h:33
+msgid "The tag fields to set when matching against CDDB results"
+msgstr "CDDB nəticələri ilə uyğunlaşdıranda təyin ediləcək teq sahələri"
+
+#: ../data/org.gnome.EasyTAG.gschema.xml.h:34
+msgid "Which tag fields should be set when matching against selected files and CDDB results"
+msgstr "Seçilmiş fayllar CDDB nəticələri ilə uyğunlaşdırılanda hansı teq sahələrinin təyin ediləcəyi"
+
+#: ../data/org.gnome.EasyTAG.gschema.xml.h:41
+msgid "Show changed files in bold"
+msgstr "Dəyişdirilmiş faylları qalın göstər"
+
+#: ../data/org.gnome.EasyTAG.gschema.xml.h:42
+msgid "Whether to highlight changed files in the file list by making them bold, or alternatively by making them red"
+msgstr "Fayl siyahısında dəyişdirilmiş faylların qalın, yoxsa qırmızı göstərilərək vurğulanacağı"
+
+#: ../data/org.gnome.EasyTAG.gschema.xml.h:45
+msgid "How to sort audio files in the file list"
+msgstr "Fayl siyahısında səs fayllarının necə sıralanacağı"
+
+#: ../data/org.gnome.EasyTAG.gschema.xml.h:46
+msgid "Sort files in ascending or descending order for the selected type"
+msgstr "Faylları seçilmiş növ üzrə artan və ya azalan sıra ilə düz"
+
+#: ../data/org.gnome.EasyTAG.gschema.xml.h:49
+msgid "Use a non-standard character encoding when reading ID3 tags"
+msgstr "ID3 teqləri oxunanda qeyri-standart simvol kodlaşdırmasından istifadə et"
+
+#: ../data/org.gnome.EasyTAG.gschema.xml.h:53
+msgid "Write ID3v1 tags"
+msgstr "ID3v1 teqlərini yaz"
+
+#: ../data/org.gnome.EasyTAG.gschema.xml.h:55
+msgid "The character set for writing ID3v1 tags"
+msgstr "ID3v1 teqlərini yazmaq üçün simvol dəsti"
+
+#: ../data/org.gnome.EasyTAG.gschema.xml.h:56
+msgid "Choose the character set to be used when writing ID3v1 tags"
+msgstr "ID3v1 teqləri yazılanda istifadə ediləcək simvol dəstini seçin"
+
+#: ../data/org.gnome.EasyTAG.gschema.xml.h:57
+msgid "Encoding options when writing ID3v1 tags"
+msgstr "ID3v1 teqləri yazılanda kodlaşdırma seçimləri"
+
+#: ../data/org.gnome.EasyTAG.gschema.xml.h:58
+msgid "Additional options to pass to iconv() when converting between encodings when writing ID3v1 tags"
+msgstr "ID3v1 teqləri yazılarkən kodlaşdırmalar çevriləndə iconv() funksiyasına ötürüləcək əlavə seçimlər"
+
+#: ../data/org.gnome.EasyTAG.gschema.xml.h:59
+msgid "The character set for reading ID3v1 and ID3v2 tags"
+msgstr "ID3v1 və ID3v2 teqlərini oxumaq üçün simvol dəsti"
+
+#: ../data/org.gnome.EasyTAG.gschema.xml.h:61
+msgid "Write ID3v2 tags"
+msgstr "ID3v2 teqlərini yaz"
+
+#: ../data/org.gnome.EasyTAG.gschema.xml.h:63
+msgid "Enable ID3v2.4 support"
+msgstr "ID3v2.4 dəstəyini aktivləşdir"
+
+#: ../data/org.gnome.EasyTAG.gschema.xml.h:64
+msgid "Whether to write ID3v2.4 tags when ID3v2 support is enabled"
+msgstr "ID3v2 dəstəyi aktiv olanda ID3v2.4 teqlərinin yazılıb-yazılmayacağı"
+
+#: ../data/org.gnome.EasyTAG.gschema.xml.h:65
+msgid "Convert old ID3 tag versions to new ones"
+msgstr "Köhnə ID3 teq versiyalarını yenilərinə çevir"
+
+#: ../data/org.gnome.EasyTAG.gschema.xml.h:69
+msgid "Use CRC-32 in ID3v2 tags"
+msgstr "ID3v2 teqlərində CRC-32-dən istifadə et"
+
+#: ../data/org.gnome.EasyTAG.gschema.xml.h:73
+msgid "Use Unicode character encoding in ID3v2 tags"
+msgstr "ID3v2 teqlərində Unicode simvol kodlaşdırmasından istifadə et"
+
+#: ../data/org.gnome.EasyTAG.gschema.xml.h:74
+msgid "Whether to use a Unicode character set when writing ID3v2 tags"
+msgstr "ID3v2 teqləri yazılanda Unicode simvol dəstindən istifadə edilib-edilməyəcəyi"
+
+#: ../data/org.gnome.EasyTAG.gschema.xml.h:75
+msgid "The Unicode character set for writing ID3v2 tags"
+msgstr "ID3v2 teqlərini yazmaq üçün Unicode simvol dəsti"
+
+#: ../data/org.gnome.EasyTAG.gschema.xml.h:76
+msgid "Choose the Unicode character set to be used when writing ID3v2 tags"
+msgstr "ID3v2 teqləri yazılanda istifadə ediləcək Unicode simvol dəstini seçin"
+
+#: ../data/org.gnome.EasyTAG.gschema.xml.h:77
+msgid "The character set for writing ID3v2 tags"
+msgstr "ID3v2 teqlərini yazmaq üçün simvol dəsti"
+
+#: ../data/org.gnome.EasyTAG.gschema.xml.h:78
+msgid "Override the typical Unicode character set to be used when writing ID3v2 tags"
+msgstr "ID3v2 teqləri yazılanda adi Unicode simvol dəsti əvəzinə başqasından istifadə et"
+
+#: ../data/org.gnome.EasyTAG.gschema.xml.h:79
+msgid "Encoding options when writing ID3v2 tags"
+msgstr "ID3v2 teqləri yazılanda kodlaşdırma seçimləri"
+
+#: ../data/org.gnome.EasyTAG.gschema.xml.h:80
+msgid "Additional options to pass to iconv() when converting between encodings when writing ID3v2 tags"
+msgstr "ID3v2 teqləri yazılarkən kodlaşdırmalar çevriləndə iconv() funksiyasına ötürüləcək əlavə seçimlər"
+
+#: ../data/org.gnome.EasyTAG.gschema.xml.h:81
+msgid "Automatically complete the date"
+msgstr "Tarixi avtomatik tamamla"
+
+#: ../data/org.gnome.EasyTAG.gschema.xml.h:83
+msgid "Pad the disc number tag field"
+msgstr "Disk nömrəsi teq sahəsini tamamla"
+
+#: ../data/org.gnome.EasyTAG.gschema.xml.h:85
+msgid "The length of the disc number field"
+msgstr "Disk nömrəsi sahəsinin uzunluğu"
+
+#: ../data/org.gnome.EasyTAG.gschema.xml.h:86
+msgid "The length of the disc number field, which controls if the field is padded with leading zeroes"
+msgstr "Sahənin qabağına sıfırlar əlavə edilib-edilməyəcəyini müəyyən edən disk nömrəsi sahəsinin uzunluğu"
+
+#: ../data/org.gnome.EasyTAG.gschema.xml.h:88
+msgid "Whether to, when adding cover art, automatically select the type for an image based on its filename"
+msgstr "Üz qabığı əlavə ediləndə şəklin növünün fayl adına görə avtomatik seçilib-seçilməyəcəyi"
+
+#: ../data/org.gnome.EasyTAG.gschema.xml.h:89
+msgid "Pad the track number tag field"
+msgstr "Trek nömrəsi teq sahəsini tamamla"
+
+#: ../data/org.gnome.EasyTAG.gschema.xml.h:91
+msgid "The length of the track number field"
+msgstr "Trek nömrəsi sahəsinin uzunluğu"
+
+#: ../data/org.gnome.EasyTAG.gschema.xml.h:92
+msgid "The length of the track number field, which controls if the field is padded with leading zeroes"
+msgstr "Sahənin qabağına sıfırlar əlavə edilib-edilməyəcəyini müəyyən edən trek nömrəsi sahəsinin uzunluğu"
+
+#: ../data/org.gnome.EasyTAG.gschema.xml.h:95
+msgid "Convert spaces and underscores when filling tag fields"
+msgstr "Teq sahələri doldurulanda boşluqları və alt xətləri çevir"
+
+#: ../data/org.gnome.EasyTAG.gschema.xml.h:97
+#, no-c-format
+msgid "Whether to convert to spaces (and %20) or underscores when filling tag fields from filenames"
+msgstr "Teq sahələri fayl adlarından doldurulanda boşluğa (və %20), yoxsa alt xəttə çeviriləcəyi"
+
+#: ../data/org.gnome.EasyTAG.gschema.xml.h:98
+msgid "Overwrite tag field"
+msgstr "Teq sahəsinin üzərinə yaz"
+
+#: ../data/org.gnome.EasyTAG.gschema.xml.h:100
+msgid "Set the default comment"
+msgstr "Standart şərhi təyin et"
+
+#: ../data/org.gnome.EasyTAG.gschema.xml.h:102
+msgid "Default comment for filling tags"
+msgstr "Teqləri doldurmaq üçün standart şərh"
+
+#: ../data/org.gnome.EasyTAG.gschema.xml.h:103
+msgid "The default comment to use when filling tags"
+msgstr "Teqlər doldurulanda istifadə ediləcək standart şərh"
+
+#: ../data/org.gnome.EasyTAG.gschema.xml.h:104
+msgid "Use the CRC-32 as the default comment"
+msgstr "CRC-32-dən standart şərh kimi istifadə et"
+
+#: ../data/org.gnome.EasyTAG.gschema.xml.h:116
+msgid "Run the current scanner when loading filenames from a file"
+msgstr "Fayl adları fayldan yüklənəndə cari skaneri işə sal"
+
+#: ../data/org.gnome.EasyTAG.gschema.xml.h:118
+msgid "Process these tag fields"
+msgstr "Bu teq sahələrini emal et"
+
+#: ../data/org.gnome.EasyTAG.gschema.xml.h:119
+msgid "The tag fields to process when using the scanner"
+msgstr "Skanerdən istifadə ediləndə emal olunacaq teq sahələri"
+
+#: ../data/org.gnome.EasyTAG.gschema.xml.h:120
+msgid "Convert tag fields when processing"
+msgstr "Emal zamanı teq sahələrini çevir"
+
+#: ../data/org.gnome.EasyTAG.gschema.xml.h:122
+#, no-c-format
+msgid "Whether to convert to spaces (and %20), underscores or other characters when processing tag fields"
+msgstr "Teq sahələri emal ediləndə boşluğa (və %20), alt xəttə, yoxsa başqa simvollara çeviriləcəyi"
+
+#: ../data/org.gnome.EasyTAG.gschema.xml.h:123
+msgid "Convert characters in tags"
+msgstr "Teqlərdəki simvolları çevir"
+
+#: ../data/org.gnome.EasyTAG.gschema.xml.h:124
+msgid "Whether to convert characters of the tag from one value to another when processing tag fields"
+msgstr "Teq sahələri emal ediləndə teqin simvollarının bir qiymətdən başqasına çevrilib-çevrilməyəcəyi"
+
+#: ../data/org.gnome.EasyTAG.gschema.xml.h:125
+msgid "Convert the following characters when processing tag fields"
+msgstr "Teq sahələri emal ediləndə bu simvolları çevir"
+
+#: ../data/org.gnome.EasyTAG.gschema.xml.h:126
+msgid "Replace any matched sequence of characters with this string when processing tag fields"
+msgstr "Teq sahələri emal ediləndə uyğun gələn simvol ardıcıllıqlarını bu sətirlə əvəz et"
+
+#: ../data/org.gnome.EasyTAG.gschema.xml.h:127
+msgid "Capitalize tag fields when processing"
+msgstr "Emal zamanı teq sahələrinin hərflərini böyüt"
+
+#: ../data/org.gnome.EasyTAG.gschema.xml.h:128
+msgid "Whether to change the capitalization when processing tag fields"
+msgstr "Teq sahələri emal ediləndə böyük-kiçik hərflərin dəyişdirilib-dəyişdirilməyəcəyi"
+
+#: ../data/org.gnome.EasyTAG.gschema.xml.h:129
+msgid "Upper-case prepositions"
+msgstr "Ön qoşmaları böyüt"
+
+#: ../data/org.gnome.EasyTAG.gschema.xml.h:131
+msgid "Detect roman numerals"
+msgstr "Rum rəqəmlərini tap"
+
+#: ../data/org.gnome.EasyTAG.gschema.xml.h:135
+msgid "Insert spaces before capital letters"
+msgstr "Böyük hərflərdən əvvəl boşluq daxil et"
+
+#: ../data/org.gnome.EasyTAG.gschema.xml.h:137
+msgid "Remove duplicate spaces"
+msgstr "Təkrarlanan boşluqları sil"
+
+#: ../data/org.gnome.EasyTAG.gschema.xml.h:139
+msgid "Playlist filename mask"
+msgstr "Pleylistin fayl adı maskası"
+
+#: ../data/org.gnome.EasyTAG.gschema.xml.h:140
+msgid "The default filename mask to use for a new playlist"
+msgstr "Yeni pleylist üçün istifadə ediləcək standart fayl adı maskası"
+
+#: ../data/org.gnome.EasyTAG.gschema.xml.h:141
+msgid "Use a filename mask when generating a playlist"
+msgstr "Pleylist yaradanda fayl adı maskasından istifadə et"
+
+#: ../data/org.gnome.EasyTAG.gschema.xml.h:142
+msgid "Whether to use a filename mask when creating playlists"
+msgstr "Pleylist yaradanda fayl adı maskasından istifadə edilib-edilməyəcəyi"
+
+#: ../data/org.gnome.EasyTAG.gschema.xml.h:143
+msgid "Create playlists with only the selected files"
+msgstr "Pleylistləri yalnız seçilmiş fayllarla yarat"
+
+#: ../data/org.gnome.EasyTAG.gschema.xml.h:145
+msgid "Use relative paths when creating playlists"
+msgstr "Pleylist yaradanda nisbi yollardan istifadə et"
+
+#: ../data/org.gnome.EasyTAG.gschema.xml.h:146
+msgid "Whether to use relative paths for files when creating playlists"
+msgstr "Pleylist yaradanda fayllar üçün nisbi yollardan istifadə edilib-edilməyəcəyi"
+
+#: ../data/org.gnome.EasyTAG.gschema.xml.h:147
+msgid "Create the playlist in the parent directory"
+msgstr "Pleylisti üst kataloqda yarat"
+
+#: ../data/org.gnome.EasyTAG.gschema.xml.h:149
+msgid "Use DOS separators for playlists"
+msgstr "Pleylistlər üçün DOS ayırıcılarından istifadə et"
+
+#: ../data/org.gnome.EasyTAG.gschema.xml.h:151
+msgid "Content of generated playlists"
+msgstr "Yaradılan pleylistlərin məzmunu"
+
+#: ../data/org.gnome.EasyTAG.gschema.xml.h:152
+msgid "Write a plain list of files, include extended information from the filename or extended information using a supplied mask"
+msgstr "Faylların sadə siyahısını yaz, fayl adından genişləndirilmiş məlumatı və ya verilmiş maska ilə genişləndirilmiş məlumatı daxil et"
+
+#: ../data/org.gnome.EasyTAG.gschema.xml.h:153
+msgid "Playlist default mask"
+msgstr "Pleylistin standart maskası"
+
+#: ../data/org.gnome.EasyTAG.gschema.xml.h:154
+msgid "The default mask to use for files in a playlist"
+msgstr "Pleylistdəki fayllar üçün istifadə ediləcək standart maska"
+
+#: ../data/org.gnome.EasyTAG.gschema.xml.h:155
+msgid "Search for files case-sensitively"
+msgstr "Faylları registrə həssas axtar"
+
+#: ../data/org.gnome.EasyTAG.gschema.xml.h:156
+msgid "Whether matches when searching for files are case-sensitive"
+msgstr "Fayl axtarışında uyğunluqların registrə həssas olub-olmaması"
+
+#: ../data/org.gnome.EasyTAG.gschema.xml.h:157
+msgid "Search in filenames"
+msgstr "Fayl adlarında axtar"
+
+#: ../data/org.gnome.EasyTAG.gschema.xml.h:158
+msgid "Perform the search on filenames"
+msgstr "Axtarışı fayl adlarında apar"
+
+#: ../data/org.gnome.EasyTAG.gschema.xml.h:159
+msgid "Search in tags"
+msgstr "Teqlərdə axtar"
+
+#: ../data/org.gnome.EasyTAG.gschema.xml.h:160
+msgid "Perform the search on tags"
+msgstr "Axtarışı teqlərdə apar"
+
+#: ../data/org.gnome.EasyTAG.gschema.xml.h:161
+msgid "Mask for filling tags from filenames"
+msgstr "Teqləri fayl adlarından doldurmaq üçün maska"
+
+#: ../data/org.gnome.EasyTAG.gschema.xml.h:162
+msgid "The default mask to use when automatically filling tags with information from filenames"
+msgstr "Teqlər fayl adlarındakı məlumatla avtomatik doldurulanda istifadə ediləcək standart maska"
+
+#: ../data/org.gnome.EasyTAG.gschema.xml.h:163
+msgid "Mask for renaming files"
+msgstr "Faylların adını dəyişmək üçün maska"
+
+#: ../data/org.gnome.EasyTAG.gschema.xml.h:164
+msgid "The default mask to use when renaming files"
+msgstr "Faylların adı dəyişdiriləndə istifadə ediləcək standart maska"
+
+#: ../data/org.gnome.EasyTAG.gschema.xml.h:165
+msgid "Mask for renaming directories"
+msgstr "Kataloqların adını dəyişmək üçün maska"
+
+#: ../data/org.gnome.EasyTAG.gschema.xml.h:166
+msgid "The default mask to use when renaming directories"
+msgstr "Kataloqların adı dəyişdiriləndə istifadə ediləcək standart maska"
+
+#: ../data/org.gnome.EasyTAG.gschema.xml.h:167
+msgid "Use a mask when renaming directories"
+msgstr "Kataloqların adını dəyişəndə maskadan istifadə et"
+
+#: ../data/org.gnome.EasyTAG.gschema.xml.h:169
+msgid "Convert spaces and underscores when renaming files"
+msgstr "Faylların adını dəyişəndə boşluqları və alt xətləri çevir"
+
+#: ../data/org.gnome.EasyTAG.gschema.xml.h:170
+msgid "Whether to convert to spaces or underscores when renaming files"
+msgstr "Faylların adı dəyişdiriləndə boşluğa, yoxsa alt xəttə çeviriləcəyi"
+
+#: ../data/org.gnome.EasyTAG.gschema.xml.h:171
+msgid "How to modify filename extensions when renaming"
+msgstr "Ad dəyişdiriləndə fayl uzantılarının necə dəyişdiriləcəyi"
+
+#: ../data/org.gnome.EasyTAG.gschema.xml.h:172
+msgid "Change the file extension to all lower-case, all upper-case or do not change it"
+msgstr "Fayl uzantısını tamamilə kiçik və ya böyük hərflərə çevir, yaxud dəyişmə"
+
+#: ../data/org.gnome.EasyTAG.gschema.xml.h:173
+msgid "Encoding options when renaming files"
+msgstr "Faylların adı dəyişdiriləndə kodlaşdırma seçimləri"
+
+#: ../data/org.gnome.EasyTAG.gschema.xml.h:174
+msgid "If the encoding of the filename does not match the filesystem encoding, choose whether to try another encoding, approximate the filesystem encoding with transliteration or discard the offending characters"
+msgstr "Fayl adının kodlaşdırması fayl sisteminin kodlaşdırmasına uyğun gəlmirsə, başqa kodlaşdırmanın sınanacağını, transliterasiya ilə fayl sistemi kodlaşdırmasına yaxınlaşdırılacağını və ya problemli simvolların atılacağını seçin"
+
+#: ../data/org.gnome.EasyTAG.gschema.xml.h:176
+msgid "Whether to replace illegal characters in a filename when using the rename function"
+msgstr "Ad dəyişmə funksiyasından istifadə ediləndə fayl adındakı icazəsiz simvolların əvəz edilib-edilməyəcəyi"
+
+#: ../data/org.gnome.EasyTAG.gschema.xml.h:177
+msgid "Show the scanner mask editor"
+msgstr "Skanerin maska redaktorunu göstər"
+
+#: ../data/org.gnome.EasyTAG.gschema.xml.h:178
+msgid "Whether to show the scanner mask editor in the tag scanner"
+msgstr "Teq skanerində maska redaktorunun göstərilib-göstərilməyəcəyi"
+
+#: ../data/org.gnome.EasyTAG.gschema.xml.h:179
+msgid "Show the scanner legend"
+msgstr "Skanerin izahatını göstər"
+
+#: ../data/org.gnome.EasyTAG.gschema.xml.h:180
+msgid "Whether to show the scanner legend in the tag scanner"
+msgstr "Teq skanerində izahatın göstərilib-göstərilməyəcəyi"
+
+#: ../data/org.gnome.EasyTAG.gschema.xml.h:181
+msgid "Show the scanner window on startup"
+msgstr "Başlanğıcda skaner pəncərəsini göstər"
+
+#: ../data/org.gnome.EasyTAG.gschema.xml.h:183
+msgid "The scan mode"
+msgstr "Skan rejimi"
+
+#: ../data/org.gnome.EasyTAG.gschema.xml.h:184
+msgid "Which type of scan to show in the scanner"
+msgstr "Skanerdə hansı skan növünün göstəriləcəyi"
+
+#: ../data/org.gnome.EasyTAG.gschema.xml.h:185
+msgid "Split Ogg title fields"
+msgstr "Ogg başlıq sahələrini böl"
+
+#: ../data/org.gnome.EasyTAG.gschema.xml.h:187
+msgid "Split Ogg artist fields"
+msgstr "Ogg ifaçı sahələrini böl"
+
+#: ../data/org.gnome.EasyTAG.gschema.xml.h:189
+msgid "Split Ogg album fields"
+msgstr "Ogg albom sahələrini böl"
+
+#: ../data/org.gnome.EasyTAG.gschema.xml.h:191
+msgid "Split Ogg genre fields"
+msgstr "Ogg janr sahələrini böl"
+
+#: ../data/org.gnome.EasyTAG.gschema.xml.h:193
+msgid "Split Ogg comment fields"
+msgstr "Ogg şərh sahələrini böl"
+
+#: ../data/org.gnome.EasyTAG.gschema.xml.h:195
+msgid "Split Ogg composer fields"
+msgstr "Ogg bəstəkar sahələrini böl"
+
+#: ../data/org.gnome.EasyTAG.gschema.xml.h:197
+msgid "Split Ogg original artist fields"
+msgstr "Ogg orijinal ifaçı sahələrini böl"
+
+#: ../data/org.gnome.EasyTAG.gschema.xml.h:199
+msgid "Page to show in the preferences dialog"
+msgstr "Seçimlər dialoqunda göstəriləcək səhifə"
+
+#: ../data/org.gnome.EasyTAG.gschema.xml.h:200
+msgid "The page in the notebook of the preferences dialog"
+msgstr "Seçimlər dialoqundakı vərəqələrdən göstəriləcək səhifə"
+
+#: ../nautilus-extension/nautilus-easytag.c:229
+msgid "Open in EasyTAG"
+msgstr "EasyTAG-də aç"
+
+#: ../nautilus-extension/nautilus-easytag.c:230
+msgid "Open the selected directory in EasyTAG"
+msgstr "Seçilmiş kataloqu EasyTAG-də aç"
+
+#: ../nautilus-extension/nautilus-easytag.c:248
+msgid "Open the selected files in EasyTAG"
+msgstr "Seçilmiş faylları EasyTAG-də aç"
+
+#. Translators: put your own name here to appear in the about dialog.
+#: ../src/about.c:88
+msgid "translator-credits"
+msgstr "Ramal Rahimov <jhonaluman@gmail.com>, 2026"
+
+#: ../src/about.c:98
+msgid "View and edit tags in audio files"
+msgstr "Səs fayllarının teqlərinə baxın və onları redaktə edin"
+
+#: ../src/application.c:44
+msgid "Print the version and exit"
+msgstr "Versiyanı göstər və çıx"
+
+#. Starting messages
+#: ../src/application.c:178
+#, c-format
+msgid "Starting EasyTAG version %s…"
+msgstr "EasyTAG-in %s versiyası başladılır…"
+
+#: ../src/application.c:182
+#, c-format
+msgid "Setting locale: ‘%s’"
+msgstr "Lokal təyin edilir: “%s”"
+
+#: ../src/application.c:188
+#, c-format
+msgid "System locale is ‘%s’, using ‘%s’"
+msgstr "Sistemin lokalı “%s”, istifadə edilən: “%s”"
+
+#: ../src/application.c:193
+msgid "Unable to create setting directories"
+msgstr "Tənzimləmə kataloqlarını yaratmaq mümkün olmadı"
+
+#: ../src/application.c:334
+#, c-format
+msgid "Website: %s"
+msgstr "Veb-sayt: %s"
+
+#: ../src/application.c:343
+msgid "- Tag and rename audio files"
+msgstr "- Səs fayllarına teq qoyun və adlarını dəyişin"
+
+#: ../src/application.c:429 ../src/file_list.c:435
+#, c-format
+msgid "Error while querying information for file ‘%s’: %s"
+msgstr "“%s” faylının məlumatını soruşarkən xəta: %s"
+
+#: ../src/application.c:478 ../src/application.c:485
+#, c-format
+msgid "Cannot open path ‘%s’"
+msgstr "“%s” yolunu açmaq olmur"
+
+#: ../src/application_window.c:361 ../src/application_window.c:379
+#, c-format
+msgid "Do you really want to delete the file ‘%s’?"
+msgstr "“%s” faylını həqiqətən silmək istəyirsiniz?"
+
+#: ../src/application_window.c:364 ../src/easytag.c:459 ../src/easytag.c:592
+msgid "Repeat action for the remaining files"
+msgstr "Gedişatı qalan fayllar üçün də təkrarla"
+
+#: ../src/application_window.c:367
+msgid "_Skip"
+msgstr "_Ötür"
+
+#: ../src/application_window.c:369 ../src/application_window.c:383
+msgid "_Delete"
+msgstr "_Sil"
+
+#: ../src/application_window.c:371 ../src/application_window.c:381
+msgid "Delete File"
+msgstr "Faylı sil"
+
+#: ../src/application_window.c:408
+#, c-format
+msgid "File ‘%s’ deleted"
+msgstr "“%s” faylı silindi"
+
+#: ../src/application_window.c:583
+#, c-format
+msgid "Cannot delete file ‘%s’"
+msgstr "“%s” faylını silmək olmur"
+
+#: ../src/application_window.c:607
+msgid "Some files were not deleted"
+msgstr "Bəzi fayllar silinmədi"
+
+#: ../src/application_window.c:609
+msgid "All files have been deleted"
+msgstr "Bütün fayllar silindi"
+
+#: ../src/application_window.c:915
+msgid "All tags have been removed"
+msgstr "Bütün teqlər silindi"
+
+#: ../src/application_window.c:1474 ../src/browser.c:361 ../src/browser.c:404 ../src/browser.c:438 ../src/browser.c:4641 ../src/browser.c:4716
+#, c-format
+msgid "Failed to launch program ‘%s’"
+msgstr "“%s” proqramını işə salmaq mümkün olmadı"
+
+#: ../src/application_window.c:1988
+#, c-format
+msgid "Could not convert filename ‘%s’ to system filename encoding"
+msgstr "“%s” fayl adını sistemin fayl adı kodlaşdırmasına çevirmək mümkün olmadı"
+
+#: ../src/application_window.c:1991
+msgid "Try setting the environment variable G_FILENAME_ENCODING."
+msgstr "G_FILENAME_ENCODING mühit dəyişənini təyin etməyi sınayın."
+
+#: ../src/application_window.c:1993 ../src/scan_dialog.c:847
+msgid "Filename translation"
+msgstr "Fayl adının çevrilməsi"
+
+#. And refresh the number of files in this directory
+#: ../src/application_window.c:2154
+#, c-format
+msgid "One file"
+msgid_plural "%u files"
+msgstr[0] "Bir fayl"
+msgstr[1] "%u fayl"
+
+#. Bitrate
+#: ../src/application_window.c:2187 ../src/tags/flac_header.c:189 ../src/tags/monkeyaudio_header.c:76 ../src/tags/mp4_header.cc:144 ../src/tags/mpeg_header.c:274 ../src/tags/musepack_header.c:78 ../src/tags/ogg_header.c:411 ../src/tags/opus_header.c:231 ../src/tags/wavpack_header.c:144
+#, c-format
+msgid "%d kb/s"
+msgstr "%d kb/s"
+
+#. Samplerate
+#: ../src/application_window.c:2190 ../src/tags/flac_header.c:192 ../src/tags/monkeyaudio_header.c:79 ../src/tags/mp4_header.cc:148 ../src/tags/mpeg_header.c:279 ../src/tags/musepack_header.c:81 ../src/tags/ogg_header.c:414 ../src/tags/opus_header.c:234 ../src/tags/wavpack_header.c:147
+#, c-format
+msgid "%d Hz"
+msgstr "%d Hs"
+
+#: ../src/application_window.c:2345 ../src/easytag.c:911
+#, c-format
+msgid "File: ‘%s’"
+msgstr "Fayl: “%s”"
+
+#. Quit EasyTAG.
+#: ../src/application_window.c:2979
+msgid "Normal exit"
+msgstr "Normal çıxış"
+
+#: ../src/application_window.c:3013 ../src/browser.c:910
+msgid "Some files have been modified but not saved"
+msgstr "Bəzi fayllar dəyişdirilib, amma saxlanılmayıb"
+
+#: ../src/application_window.c:3014 ../src/browser.c:914 ../src/easytag.c:233 ../src/easytag.c:463 ../src/easytag.c:595 ../src/easytag.c:603
+msgid "_Discard"
+msgstr "_Ləğv et"
+
+#: ../src/application_window.c:3020 ../src/easytag.c:239
+msgid "Quit"
+msgstr "Çıx"
+
+#: ../src/application_window.c:3023
+msgid "Do you want to save them before quitting?"
+msgstr "Çıxmazdan əvvəl onları saxlamaq istəyirsiniz?"
+
+#: ../src/browser.c:611
+msgid "New default directory selected for browser"
+msgstr "Bələdçi üçün yeni standart kataloq seçildi"
+
+#: ../src/browser.c:913
+msgid "Do you want to save them before changing directory?"
+msgstr "Kataloqu dəyişməzdən əvvəl onları saxlamaq istəyirsiniz?"
+
+#: ../src/browser.c:920
+msgid "Confirm Directory Change"
+msgstr "Kataloqun dəyişdirilməsini təsdiqlə"
+
+#: ../src/browser.c:2619
+msgid "All albums"
+msgstr "Bütün albomlar"
+
+#: ../src/browser.c:3871
+msgid "Select File"
+msgstr "Fayl seçin"
+
+#: ../src/browser.c:3878
+msgid "Select Directory"
+msgstr "Kataloq seçin"
+
+#: ../src/browser.c:4145
+#, c-format
+msgid "Rename the directory ‘%s’ to:"
+msgstr "“%s” kataloqunun yeni adı:"
+
+#: ../src/browser.c:4281
+msgid "You must type a directory name"
+msgstr "Kataloqun adını yazmalısınız"
+
+#: ../src/browser.c:4282 ../src/browser.c:4304
+msgid "Directory Name Error"
+msgstr "Kataloq adı xətası"
+
+#: ../src/browser.c:4300
+#, c-format
+msgid "Could not convert ‘%s’ into filename encoding"
+msgstr "“%s” fayl adı kodlaşdırmasına çevrilə bilmədi"
+
+#: ../src/browser.c:4303
+msgid "Please use another name."
+msgstr "Başqa addan istifadə edin."
+
+#: ../src/browser.c:4375
+#, c-format
+msgid "The directory name ‘%s’ already exists."
+msgstr "“%s” kataloq adı artıq mövcuddur."
+
+#: ../src/browser.c:4376 ../src/easytag.c:650
+msgid "Rename File Error"
+msgstr "Faylın adını dəyişmə xətası"
+
+#: ../src/browser.c:4415 ../src/browser.c:4444
+msgid "Rename Directory Error"
+msgstr "Kataloqun adını dəyişmə xətası"
+
+#: ../src/browser.c:4485
+msgid "Directory renamed"
+msgstr "Kataloqun adı dəyişdirildi"
+
+#: ../src/browser.c:4633 ../src/browser.c:4708
+#, c-format
+msgid "Executed command ‘%s’"
+msgstr "“%s” əmri icra edildi"
+
+#: ../src/cddb_dialog.c:281
+#, c-format
+msgid "Album: ‘%s’, artist: ‘%s’, length: ‘%s’, year: ‘%s’, genre: ‘%s’, disc ID: ‘%s’"
+msgstr "Albom: “%s”, ifaçı: “%s”, uzunluq: “%s”, il: “%s”, janr: “%s”, diskin identifikatoru: “%s”"
+
+#: ../src/cddb_dialog.c:719
+#, c-format
+msgid "Cannot resolve host: ‘%s’: %s"
+msgstr "Hostun ünvanını tapmaq olmur: “%s”: %s"
+
+#: ../src/cddb_dialog.c:726
+#, c-format
+msgid "Cannot connect to host: ‘%s’: %s"
+msgstr "Hosta qoşulmaq olmur: “%s”: %s"
+
+#. Send the request.
+#: ../src/cddb_dialog.c:799 ../src/cddb_dialog.c:1354 ../src/cddb_dialog.c:1642
+msgid "Sending request…"
+msgstr "Sorğu göndərilir…"
+
+#: ../src/cddb_dialog.c:843
+#, c-format
+msgid "The server returned a bad response ‘%s’"
+msgstr "Server yanlış cavab qaytardı: “%s”"
+
+#. Load the track list of the album
+#: ../src/cddb_dialog.c:1037
+msgid "Loading album track list…"
+msgstr "Albomun trek siyahısı yüklənir…"
+
+#. * Read the answer
+#: ../src/cddb_dialog.c:1384
+msgid "Receiving data…"
+msgstr "Verilənlər qəbul edilir…"
+
+#: ../src/cddb_dialog.c:1521
+#, c-format
+msgid "Sorry, the web-based search is currently not available"
+msgstr "Üzr istəyirik, veb axtarışı hazırda əlçatan deyil"
+
+#: ../src/cddb_dialog.c:1524 ../src/cddb_dialog.c:1857
+#, c-format
+msgid "Found one matching album"
+msgid_plural "Found %u matching albums"
+msgstr[0] "Bir uyğun albom tapıldı"
+msgstr[1] "%u uyğun albom tapıldı"
+
+#: ../src/cddb_dialog.c:1672
+#, c-format
+msgid "Receiving data of page %d (album %d/%d)…"
+msgstr "%d-ci səhifənin verilənləri qəbul edilir (albom %d/%d)…"
+
+#: ../src/cddb_dialog.c:1674
+#, c-format
+msgid "Receiving data of page %d…"
+msgstr "%d-ci səhifənin verilənləri qəbul edilir…"
+
+#: ../src/cddb_dialog.c:1690
+msgid "The server returned a bad response"
+msgstr "Server yanlış cavab qaytardı"
+
+#: ../src/cddb_dialog.c:1829
+#, c-format
+msgid "More results to load…"
+msgstr "Yüklənəcək başqa nəticələr var…"
+
+#: ../src/cddb_dialog.c:2139
+msgid "The number of CDDB results does not match the number of selected files"
+msgstr "CDDB nəticələrinin sayı seçilmiş faylların sayına uyğun gəlmir"
+
+#: ../src/cddb_dialog.c:2145
+msgid "Write Tag from CDDB"
+msgstr "CDDB-dən teq yaz"
+
+#: ../src/cddb_dialog.c:2460
+msgid "Ready to search"
+msgstr "Axtarışa hazırdır"
+
+#: ../src/cddb_dialog.c:2615
+#, c-format
+msgid "No file selected"
+msgstr "Fayl seçilməyib"
+
+#. The CD redbook standard defines the maximum number of tracks as 99, any
+#. queries with more than 99 tracks will never return a result.
+#: ../src/cddb_dialog.c:2624
+#, c-format
+msgid "More than 99 files selected. Cannot send request"
+msgstr "99-dan çox fayl seçilib. Sorğu göndərmək olmur"
+
+#: ../src/cddb_dialog.c:2630
+#, c-format
+msgid "One file selected"
+msgid_plural "%u files selected"
+msgstr[0] "Bir fayl seçilib"
+msgstr[1] "%u fayl seçilib"
+
+#: ../src/cddb_dialog.c:2757
+#, c-format
+msgid "Sending request (disc ID: %s, #tracks: %u, Disc length: %u)…"
+msgstr "Sorğu göndərilir (diskin identifikatoru: %s, trek sayı: %u, diskin uzunluğu: %u)…"
+
+#: ../src/cddb_dialog.c:2878
+#, c-format
+msgid "DiscID ‘%s’ gave one matching album"
+msgid_plural "DiscID ‘%s’ gave %u matching albums"
+msgstr[0] "“%s” disk identifikatoruna uyğun bir albom tapıldı"
+msgstr[1] "“%s” disk identifikatoruna uyğun %u albom tapıldı"
+
+#: ../src/charset.c:46
+msgid "Arabic (IBM-864)"
+msgstr "Ərəb (IBM-864)"
+
+#: ../src/charset.c:47
+msgid "Arabic (ISO-8859-6)"
+msgstr "Ərəb (ISO-8859-6)"
+
+#: ../src/charset.c:48
+msgid "Arabic (Windows-1256)"
+msgstr "Ərəb (Windows-1256)"
+
+#: ../src/charset.c:49
+msgid "Baltic (ISO-8859-13)"
+msgstr "Baltik (ISO-8859-13)"
+
+#: ../src/charset.c:50
+msgid "Baltic (ISO-8859-4)"
+msgstr "Baltik (ISO-8859-4)"
+
+#: ../src/charset.c:51
+msgid "Baltic (Windows-1257)"
+msgstr "Baltik (Windows-1257)"
+
+#: ../src/charset.c:52
+msgid "Celtic (ISO-8859-14)"
+msgstr "Kelt (ISO-8859-14)"
+
+#: ../src/charset.c:53
+msgid "Central European (IBM-852)"
+msgstr "Mərkəzi Avropa (IBM-852)"
+
+#: ../src/charset.c:54
+msgid "Central European (ISO-8859-2)"
+msgstr "Mərkəzi Avropa (ISO-8859-2)"
+
+#: ../src/charset.c:55
+msgid "Central European (Windows-1250)"
+msgstr "Mərkəzi Avropa (Windows-1250)"
+
+#: ../src/charset.c:56
+msgid "Chinese Simplified (GB18030)"
+msgstr "Sadələşdirilmiş Çin (GB18030)"
+
+#: ../src/charset.c:57
+msgid "Chinese Simplified (GB2312)"
+msgstr "Sadələşdirilmiş Çin (GB2312)"
+
+#: ../src/charset.c:58
+msgid "Chinese Traditional (Big5)"
+msgstr "Ənənəvi Çin (Big5)"
+
+#: ../src/charset.c:59
+msgid "Chinese Traditional (Big5-HKSCS)"
+msgstr "Ənənəvi Çin (Big5-HKSCS)"
+
+#: ../src/charset.c:60
+msgid "Cyrillic (IBM-855)"
+msgstr "Kiril (IBM-855)"
+
+#: ../src/charset.c:61
+msgid "Cyrillic (ISO-8859-5)"
+msgstr "Kiril (ISO-8859-5)"
+
+#: ../src/charset.c:62
+msgid "Cyrillic (ISO-IR-111)"
+msgstr "Kiril (ISO-IR-111)"
+
+#: ../src/charset.c:63
+msgid "Cyrillic (KOI8-R)"
+msgstr "Kiril (KOI8-R)"
+
+#: ../src/charset.c:64
+msgid "Cyrillic (Windows-1251)"
+msgstr "Kiril (Windows-1251)"
+
+#: ../src/charset.c:65
+msgid "Cyrillic/Russian (CP-866)"
+msgstr "Kiril/Rus (CP-866)"
+
+#: ../src/charset.c:66
+msgid "Cyrillic/Ukrainian (KOI8-U)"
+msgstr "Kiril/Ukrayna (KOI8-U)"
+
+#: ../src/charset.c:67
+msgid "English (US-ASCII)"
+msgstr "İngilis (US-ASCII)"
+
+#: ../src/charset.c:68
+msgid "Greek (ISO-8859-7)"
+msgstr "Yunan (ISO-8859-7)"
+
+#: ../src/charset.c:69
+msgid "Greek (Windows-1253)"
+msgstr "Yunan (Windows-1253)"
+
+#: ../src/charset.c:70
+msgid "Hebrew (IBM-862)"
+msgstr "İvrit (IBM-862)"
+
+#: ../src/charset.c:71
+msgid "Hebrew (Windows-1255)"
+msgstr "İvrit (Windows-1255)"
+
+#: ../src/charset.c:72
+msgid "Japanese (EUC-JP)"
+msgstr "Yapon (EUC-JP)"
+
+#: ../src/charset.c:73
+msgid "Japanese (ISO-2022-JP)"
+msgstr "Yapon (ISO-2022-JP)"
+
+#: ../src/charset.c:74
+msgid "Japanese (Shift_JIS)"
+msgstr "Yapon (Shift_JIS)"
+
+#: ../src/charset.c:75
+msgid "Korean (EUC-KR)"
+msgstr "Koreya (EUC-KR)"
+
+#: ../src/charset.c:76
+msgid "Nordic (ISO-8859-10)"
+msgstr "Skandinav (ISO-8859-10)"
+
+#: ../src/charset.c:77
+msgid "South European (ISO-8859-3)"
+msgstr "Cənubi Avropa (ISO-8859-3)"
+
+#: ../src/charset.c:78
+msgid "Thai (TIS-620)"
+msgstr "Tay (TIS-620)"
+
+#: ../src/charset.c:79
+msgid "Turkish (IBM-857)"
+msgstr "Türk (IBM-857)"
+
+#: ../src/charset.c:80
+msgid "Turkish (ISO-8859-9)"
+msgstr "Türk (ISO-8859-9)"
+
+#: ../src/charset.c:81
+msgid "Turkish (Windows-1254)"
+msgstr "Türk (Windows-1254)"
+
+#. {N_("Unicode (UTF-7)"),                   "UTF-7"         },
+#: ../src/charset.c:83
+msgid "Unicode (UTF-8)"
+msgstr "Unicode (UTF-8)"
+
+#. {N_("Unicode (UTF-16BE)"),                "UTF-16BE"      },
+#. {N_("Unicode (UTF-16LE)"),                "UTF-16LE"      },
+#. {N_("Unicode (UTF-32BE)"),                "UTF-32BE"      },
+#. {N_("Unicode (UTF-32LE)"),                "UTF-32LE"      },
+#: ../src/charset.c:90
+msgid "Vietnamese (VISCII)"
+msgstr "Vyetnam (VISCII)"
+
+#: ../src/charset.c:91
+msgid "Vietnamese (Windows-1258)"
+msgstr "Vyetnam (Windows-1258)"
+
+#: ../src/charset.c:92
+msgid "Visual Hebrew (ISO-8859-8)"
+msgstr "Vizual İvrit (ISO-8859-8)"
+
+#: ../src/charset.c:93
+msgid "Western (IBM-850)"
+msgstr "Qərb (IBM-850)"
+
+#: ../src/charset.c:94
+msgid "Western (ISO-8859-1)"
+msgstr "Qərb (ISO-8859-1)"
+
+#: ../src/charset.c:95
+msgid "Western (ISO-8859-15)"
+msgstr "Qərb (ISO-8859-15)"
+
+#: ../src/charset.c:96
+msgid "Western (Windows-1252)"
+msgstr "Qərb (Windows-1252)"
+
+#: ../src/charset.c:576
+#, c-format
+msgid "The UTF-8 string ‘%s’ could not be converted into filename encoding: %s"
+msgstr "“%s” UTF-8 sətri fayl adı kodlaşdırmasına çevrilə bilmədi: %s"
+
+#: ../src/charset.c:577
+msgid "Invalid UTF-8"
+msgstr "Yararsız UTF-8"
+
+#: ../src/charset.c:634
+#, c-format
+msgid "The string ‘%s’ could not be converted into UTF-8: %s"
+msgstr "“%s” sətri UTF-8-ə çevrilə bilmədi: %s"
+
+#: ../src/easytag.c:229
+#, c-format
+msgid "A file was changed by an external program"
+msgid_plural "%d files were changed by an external program"
+msgstr[0] "Bir fayl xarici proqram tərəfindən dəyişdirilib"
+msgstr[1] "%d fayl xarici proqram tərəfindən dəyişdirilib"
+
+#: ../src/easytag.c:238
+msgid "Do you want to continue saving the file?"
+msgstr "Faylı saxlamağa davam etmək istəyirsiniz?"
+
+#: ../src/easytag.c:299 ../src/easytag.c:320
+msgid "Saving files was stopped"
+msgstr "Faylların saxlanması dayandırıldı"
+
+#: ../src/easytag.c:322
+msgid "All files have been saved"
+msgstr "Bütün fayllar saxlanıldı"
+
+#: ../src/easytag.c:452
+#, c-format
+msgid "Do you want to write the tag of file ‘%s’?"
+msgstr "“%s” faylının teqini yazmaq istəyirsiniz?"
+
+#: ../src/easytag.c:454
+msgid "Confirm Tag Writing"
+msgstr "Teqin yazılmasını təsdiqlə"
+
+#. Directories and filename changed
+#: ../src/easytag.c:555
+msgid "Rename File and Directory"
+msgstr "Fayl və kataloqun adını dəyiş"
+
+#: ../src/easytag.c:556
+msgid "File and directory rename confirmation required"
+msgstr "Fayl və kataloqun adını dəyişmək üçün təsdiq lazımdır"
+
+#: ../src/easytag.c:557
+#, c-format
+msgid "Do you want to rename the file and directory ‘%s’ to ‘%s’?"
+msgstr "“%s” fayl və kataloqunun adını “%s” olaraq dəyişmək istəyirsiniz?"
+
+#: ../src/easytag.c:563
+msgid "Directory rename confirmation required"
+msgstr "Kataloqun adını dəyişmək üçün təsdiq lazımdır"
+
+#: ../src/easytag.c:564
+#, c-format
+msgid "Do you want to rename the directory ‘%s’ to ‘%s’?"
+msgstr "“%s” kataloqunun adını “%s” olaraq dəyişmək istəyirsiniz?"
+
+#: ../src/easytag.c:572
+msgid "File rename confirmation required"
+msgstr "Faylın adını dəyişmək üçün təsdiq lazımdır"
+
+#: ../src/easytag.c:573
+#, c-format
+msgid "Do you want to rename the file ‘%s’ to ‘%s’?"
+msgstr "“%s” faylının adını “%s” olaraq dəyişmək istəyirsiniz?"
+
+#: ../src/easytag.c:643
+#, c-format
+msgid "Cannot rename file ‘%s’ to ‘%s’"
+msgstr "“%s” faylının adını “%s” olaraq dəyişmək olmur"
+
+#: ../src/easytag.c:657
+#, c-format
+msgid "Cannot rename file ‘%s’ to ‘%s’: %s"
+msgstr "“%s” faylının adını “%s” olaraq dəyişmək olmur: %s"
+
+#: ../src/easytag.c:662
+msgid "File(s) not renamed"
+msgstr "Fayl(lar)ın adı dəyişdirilmədi"
+
+#: ../src/easytag.c:724
+#, c-format
+msgid "Writing tag of ‘%s’"
+msgstr "“%s” teqi yazılır"
+
+#: ../src/easytag.c:732
+#, c-format
+msgid "Wrote tag of ‘%s’"
+msgstr "“%s” teqi yazıldı"
+
+#: ../src/easytag.c:752
+msgid "You have tried to save this tag to Unicode but it was detected that your version of id3lib is buggy"
+msgstr "Bu teqi Unicode kimi saxlamağa çalışdınız, amma id3lib versiyanızın xətalı olduğu aşkar edildi"
+
+#: ../src/easytag.c:757
+#, c-format
+msgid ""
+"If you reload this file, some characters in the tag may not be displayed correctly. Please, apply the patch src/id3lib/patch_id3lib_3.8.3_UTF16_writing_bug.diff to id3lib, which is available in the EasyTAG package sources.\n"
+"Note that this message will appear only once.\n"
+"\n"
+"File: %s"
+msgstr ""
+"Bu faylı yenidən yükləsəniz, teqdəki bəzi simvollar düzgün göstərilməyə bilər. EasyTAG paketinin mənbələrində olan src/id3lib/patch_id3lib_3.8.3_UTF16_writing_bug.diff yamağını id3lib-ə tətbiq edin.\n"
+"Bu mesaj yalnız bir dəfə göstəriləcək.\n"
+"\n"
+"Fayl: %s"
+
+#: ../src/easytag.c:780
+#, c-format
+msgid "Cannot write tag in file ‘%s’"
+msgstr "“%s” faylına teq yazmaq olmur"
+
+#: ../src/easytag.c:785
+msgid "Tag Write Error"
+msgstr "Teq yazma xətası"
+
+#: ../src/easytag.c:861 ../src/easytag.c:1095
+#, c-format
+msgid "Cannot read directory ‘%s’"
+msgstr "“%s” kataloqunu oxumaq olmur"
+
+#: ../src/easytag.c:865
+msgid "Directory Read Error"
+msgstr "Kataloqu oxuma xətası"
+
+#. Read the directory recursively
+#: ../src/easytag.c:886
+#, c-format
+msgid "Search in progress…"
+msgstr "Axtarış davam edir…"
+
+#: ../src/easytag.c:958
+#, c-format
+msgid "Found one file in this directory and subdirectories"
+msgid_plural "Found %u files in this directory and subdirectories"
+msgstr[0] "Bu kataloqda və alt kataloqlarında bir fayl tapıldı"
+msgstr[1] "Bu kataloqda və alt kataloqlarında %u fayl tapıldı"
+
+#: ../src/easytag.c:965
+#, c-format
+msgid "Found one file in this directory"
+msgid_plural "Found %u files in this directory"
+msgstr[0] "Bu kataloqda bir fayl tapıldı"
+msgstr[1] "Bu kataloqda %u fayl tapıldı"
+
+#: ../src/easytag.c:982
+msgid "No file found in this directory and subdirectories"
+msgstr "Bu kataloqda və alt kataloqlarında fayl tapılmadı"
+
+#: ../src/easytag.c:984
+msgid "No file found in this directory"
+msgstr "Bu kataloqda fayl tapılmadı"
+
+#: ../src/easytag.c:1060
+#, c-format
+msgid "Error opening directory ‘%s’: %s"
+msgstr "“%s” kataloqunu açarkən xəta: %s"
+
+#: ../src/easytag.c:1115
+msgid "Searching for audio files…"
+msgstr "Səs faylları axtarılır…"
+
+#: ../src/easytag.c:1116
+msgid "Searching"
+msgstr "Axtarılır"
+
+#: ../src/easytag.c:1117
+msgid "_Stop"
+msgstr "_Dayandır"
+
+#: ../src/file_area.c:244 ../src/file_area.c:299
+msgid "File not found"
+msgstr "Fayl tapılmadı"
+
+#: ../src/file_area.c:249 ../src/load_files_dialog.c:232
+#, c-format
+msgid "Cannot query file information ‘%s’"
+msgstr "“%s” faylının məlumatını soruşmaq olmur"
+
+#: ../src/file_area.c:283
+msgid "Read-only file"
+msgstr "Yalnız oxunan fayl"
+
+#: ../src/file_list.c:245
+#, c-format
+msgid "Error reading ID3 tag from file ‘%s’: %s"
+msgstr "“%s” faylından ID3 teqini oxuyarkən xəta: %s"
+
+#: ../src/file_list.c:256
+#, c-format
+msgid "Error reading tag from Ogg file ‘%s’: %s"
+msgstr "“%s” Ogg faylından teqi oxuyarkən xəta: %s"
+
+#: ../src/file_list.c:267
+#, c-format
+msgid "Error reading tag from FLAC file ‘%s’: %s"
+msgstr "“%s” FLAC faylından teqi oxuyarkən xəta: %s"
+
+#: ../src/file_list.c:277
+#, c-format
+msgid "Error reading APE tag from file ‘%s’: %s"
+msgstr "“%s” faylından APE teqini oxuyarkən xəta: %s"
+
+#: ../src/file_list.c:287
+#, c-format
+msgid "Error reading tag from MP4 file ‘%s’: %s"
+msgstr "“%s” MP4 faylından teqi oxuyarkən xəta: %s"
+
+#: ../src/file_list.c:298
+#, c-format
+msgid "Error reading tag from WavPack file ‘%s’: %s"
+msgstr "“%s” WavPack faylından teqi oxuyarkən xəta: %s"
+
+#: ../src/file_list.c:309
+#, c-format
+msgid "Error reading tag from Opus file ‘%s’: %s"
+msgstr "“%s” Opus faylından teqi oxuyarkən xəta: %s"
+
+#: ../src/file_list.c:345
+#, c-format
+msgid "The year value ‘%s’ seems to be invalid in file ‘%s’. The information will be lost when saving"
+msgstr "“%s” il qiyməti “%s” faylında yararsız görünür. Saxlayanda bu məlumat itəcək"
+
+#: ../src/file_list.c:501
+#, c-format
+msgid "Automatic corrections applied for file ‘%s’"
+msgstr "“%s” faylına avtomatik düzəlişlər tətbiq edildi"
+
+#: ../src/load_files_dialog.c:272 ../src/setting.c:329
+#, c-format
+msgid "Cannot open file ‘%s’: %s"
+msgstr "“%s” faylını açmaq olmur: %s"
+
+#: ../src/load_files_dialog.c:302
+#, c-format
+msgid "Error reading file ‘%s’"
+msgstr "“%s” faylını oxuyarkən xəta"
+
+#: ../src/load_files_dialog.c:742 ../src/load_files_dialog.c:845
+msgid "Insert a blank line"
+msgstr "Boş sətir daxil et"
+
+#: ../src/load_files_dialog.c:746 ../src/load_files_dialog.c:849
+msgid "Delete this line"
+msgstr "Bu sətri sil"
+
+#: ../src/load_files_dialog.c:757 ../src/load_files_dialog.c:860
+msgid "Move this line up"
+msgstr "Bu sətri yuxarı köçür"
+
+#: ../src/load_files_dialog.c:761 ../src/load_files_dialog.c:864
+msgid "Move this line down"
+msgstr "Bu sətri aşağı köçür"
+
+#: ../src/misc.c:176
+msgid "You must type a program name"
+msgstr "Proqramın adını yazmalısınız"
+
+#: ../src/misc.c:177
+msgid "Program Name Error"
+msgstr "Proqram adı xətası"
+
+#: ../src/picture.c:174
+msgid "JPEG image"
+msgstr "JPEG şəkli"
+
+#: ../src/picture.c:176
+msgid "PNG image"
+msgstr "PNG şəkli"
+
+#: ../src/picture.c:178
+msgid "GIF image"
+msgstr "GIF şəkli"
+
+#: ../src/picture.c:181
+msgid "Unknown image"
+msgstr "Naməlum şəkil"
+
+#: ../src/picture.c:193
+msgid "32×32 pixel PNG file icon"
+msgstr "32×32 piksellik PNG fayl nişanı"
+
+#: ../src/picture.c:195
+msgid "Other file icon"
+msgstr "Digər fayl nişanı"
+
+#: ../src/picture.c:197
+msgid "Cover (front)"
+msgstr "Üz qabığı (ön)"
+
+#: ../src/picture.c:199
+msgid "Cover (back)"
+msgstr "Üz qabığı (arxa)"
+
+#: ../src/picture.c:201
+msgid "Leaflet page"
+msgstr "Buklet səhifəsi"
+
+#: ../src/picture.c:203
+msgid "Media (such as label side of CD)"
+msgstr "Daşıyıcı (məsələn, CD-nin üz tərəfi)"
+
+#: ../src/picture.c:205
+msgid "Lead artist/lead performer/soloist"
+msgstr "Əsas ifaçı/solist"
+
+#: ../src/picture.c:207
+msgid "Artist/performer"
+msgstr "İfaçı"
+
+#: ../src/picture.c:209
+msgid "Conductor"
+msgstr "Dirijor"
+
+#: ../src/picture.c:211
+msgid "Band/Orchestra"
+msgstr "Qrup/Orkestr"
+
+#: ../src/picture.c:215
+msgid "Lyricist/text writer"
+msgstr "Sözlərin müəllifi"
+
+#: ../src/picture.c:217
+msgid "Recording location"
+msgstr "Yazılma yeri"
+
+#: ../src/picture.c:219
+msgid "During recording"
+msgstr "Yazılma zamanı"
+
+#: ../src/picture.c:221
+msgid "During performance"
+msgstr "İfa zamanı"
+
+#: ../src/picture.c:223
+msgid "Movie/video screen capture"
+msgstr "Film/video ekran görüntüsü"
+
+#: ../src/picture.c:225
+msgid "A bright colored fish"
+msgstr "Parlaq rəngli balıq"
+
+#: ../src/picture.c:227
+msgid "Illustration"
+msgstr "İllustrasiya"
+
+#: ../src/picture.c:229
+msgid "Band/Artist logotype"
+msgstr "Qrupun/İfaçının loqotipi"
+
+#: ../src/picture.c:231
+msgid "Publisher/studio logotype"
+msgstr "Nəşriyyatın/studiyanın loqotipi"
+
+#: ../src/picture.c:235
+msgid "Unknown image type"
+msgstr "Naməlum şəkil növü"
+
+#: ../src/picture.c:298 ../src/picture.c:304
+msgid "pixels"
+msgstr "piksel"
+
+#: ../src/picture.c:298 ../src/picture.c:304
+msgid "Type"
+msgstr "Növ"
+
+#: ../src/picture.c:478 ../src/tags/id3_tag.c:1516 ../src/tags/vcedit.c:517
+#, c-format
+msgid "Input truncated or empty"
+msgstr "Giriş kəsilib və ya boşdur"
+
+#: ../src/playlist_dialog.c:530
+#, c-format
+msgid "Cannot write playlist file ‘%s’"
+msgstr "“%s” pleylist faylını yazmaq olmur"
+
+#: ../src/playlist_dialog.c:534
+msgid "Playlist File Error"
+msgstr "Pleylist faylı xətası"
+
+#: ../src/playlist_dialog.c:542
+#, c-format
+msgid "Wrote playlist file ‘%s’"
+msgstr "“%s” pleylist faylı yazıldı"
+
+#: ../src/playlist_dialog.c:625 ../src/scan_dialog.c:2640 ../src/scan_dialog.c:2703
+msgid "Invalid scanner mask"
+msgstr "Yararsız skaner maskası"
+
+#: ../src/preferences_dialog.c:864
+msgid "The selected default path is invalid"
+msgstr "Seçilmiş standart yol yararsızdır"
+
+#: ../src/preferences_dialog.c:866
+#, c-format
+msgid ""
+"Path: ‘%s’\n"
+"Error: %s"
+msgstr ""
+"Yol: “%s”\n"
+"Xəta: %s"
+
+#: ../src/preferences_dialog.c:870
+msgid "Invalid Path Error"
+msgstr "Yararsız yol xətası"
+
+#: ../src/scan_dialog.c:433
+#, c-format
+msgid "Cannot calculate CRC value of file ‘%s’"
+msgstr "“%s” faylının CRC qiymətini hesablamaq olmur"
+
+#: ../src/scan_dialog.c:448
+msgid "Tag successfully scanned"
+msgstr "Teq uğurla skan edildi"
+
+#: ../src/scan_dialog.c:451
+#, c-format
+msgid "Tag successfully scanned ‘%s’"
+msgstr "Teq uğurla skan edildi: “%s”"
+
+#: ../src/scan_dialog.c:494
+#, c-format
+msgid "The extension ‘%s’ was not found in filename ‘%s’"
+msgstr "“%s” uzantısı “%s” fayl adında tapılmadı"
+
+#: ../src/scan_dialog.c:586 ../src/scan_dialog.c:617
+#, c-format
+msgid "Cannot find separator ‘%s’ within ‘%s’"
+msgstr "“%s” ayırıcısını “%s” içində tapmaq olmur"
+
+#: ../src/scan_dialog.c:845
+#, c-format
+msgid "Could not convert filename ‘%s’ into system filename encoding"
+msgstr "“%s” fayl adını sistemin fayl adı kodlaşdırmasına çevirmək mümkün olmadı"
+
+#: ../src/scan_dialog.c:871
+msgid "New filename successfully scanned"
+msgstr "Yeni fayl adı uğurla skan edildi"
+
+#: ../src/scan_dialog.c:875
+#, c-format
+msgid "New filename successfully scanned ‘%s’"
+msgstr "Yeni fayl adı uğurla skan edildi: “%s”"
+
+#: ../src/scan_dialog.c:1244
+#, c-format
+msgid "Error while processing fields ‘%s’"
+msgstr "“%s” sahələrini emal edərkən xəta"
+
+#: ../src/scan_dialog.c:2120
+msgid "New_mask"
+msgstr "Yeni_maska"
+
+#: ../src/scan_dialog.c:2770
+msgid "All tags have been scanned"
+msgstr "Bütün teqlər skan edildi"
+
+#: ../src/search_dialog.c:636
+#, c-format
+msgid "Found one file"
+msgid_plural "Found %d files"
+msgstr[0] "Bir fayl tapıldı"
+msgstr[1] "%d fayl tapıldı"
+
+#: ../src/search_dialog.c:719
+msgid "Ready to search…"
+msgstr "Axtarışa hazırdır…"
+
+#: ../src/setting.c:246
+#, c-format
+msgid "Cannot write list to file ‘%s’: %s"
+msgstr "Siyahını “%s” faylına yazmaq olmur: %s"
+
+#. Fall back to defaults.
+#: ../src/setting.c:352
+msgid "Loading default ‘Fill Tag’ masks…"
+msgstr "Standart “Teqi doldur” maskaları yüklənir…"
+
+#. Fall back to defaults.
+#: ../src/setting.c:382
+msgid "Loading default ‘Rename File’ masks…"
+msgstr "Standart “Faylın adını dəyiş” maskaları yüklənir…"
+
+#: ../src/status_bar.c:143
+msgid "Ready to start"
+msgstr "Başlamağa hazırdır"
+
+#: ../src/tag_area.c:169
+#, c-format
+msgid "Selected files tagged with title ‘%s’"
+msgstr "Seçilmiş fayllara “%s” başlığı yazıldı"
+
+#: ../src/tag_area.c:174
+msgid "Removed title from selected files"
+msgstr "Seçilmiş fayllardan başlıq silindi"
+
+#: ../src/tag_area.c:192
+#, c-format
+msgid "Selected files tagged with artist ‘%s’"
+msgstr "Seçilmiş fayllara “%s” ifaçısı yazıldı"
+
+#: ../src/tag_area.c:197
+msgid "Removed artist from selected files"
+msgstr "Seçilmiş fayllardan ifaçı silindi"
+
+#: ../src/tag_area.c:215
+#, c-format
+msgid "Selected files tagged with album artist ‘%s’"
+msgstr "Seçilmiş fayllara “%s” albom ifaçısı yazıldı"
+
+#: ../src/tag_area.c:220
+msgid "Removed album artist from selected files"
+msgstr "Seçilmiş fayllardan albom ifaçısı silindi"
+
+#: ../src/tag_area.c:238
+#, c-format
+msgid "Selected files tagged with album ‘%s’"
+msgstr "Seçilmiş fayllara “%s” albomu yazıldı"
+
+#: ../src/tag_area.c:243
+msgid "Removed album name from selected files"
+msgstr "Seçilmiş fayllardan albom adı silindi"
+
+#: ../src/tag_area.c:281
+#, c-format
+msgid "Selected files tagged with disc number ‘%s/%s’"
+msgstr "Seçilmiş fayllara “%s/%s” disk nömrəsi yazıldı"
+
+#: ../src/tag_area.c:288
+#, c-format
+msgid "Selected files tagged with disc number like ‘xx’"
+msgstr "Seçilmiş fayllara “xx” şəklində disk nömrəsi yazıldı"
+
+#: ../src/tag_area.c:293
+msgid "Removed disc number from selected files"
+msgstr "Seçilmiş fayllardan disk nömrəsi silindi"
+
+#: ../src/tag_area.c:313
+#, c-format
+msgid "Selected files tagged with year ‘%s’"
+msgstr "Seçilmiş fayllara “%s” ili yazıldı"
+
+#: ../src/tag_area.c:318
+msgid "Removed year from selected files"
+msgstr "Seçilmiş fayllardan il silindi"
+
+#: ../src/tag_area.c:348 ../src/tag_area.c:453
+#, c-format
+msgid "Selected files tagged with track like ‘xx/%s’"
+msgstr "Seçilmiş fayllara “xx/%s” şəklində trek yazıldı"
+
+#: ../src/tag_area.c:352
+#, c-format
+msgid "Selected files tagged with track like ‘xx’"
+msgstr "Seçilmiş fayllara “xx” şəklində trek yazıldı"
+
+#: ../src/tag_area.c:357 ../src/tag_area.c:458
+msgid "Removed track number from selected files"
+msgstr "Seçilmiş fayllardan trek nömrəsi silindi"
+
+#. msg = g_strdup_printf(_("All %d tracks numbered sequentially."), ETCore->ETFileSelectionList_Length);
+#: ../src/tag_area.c:416
+#, c-format
+msgid "Selected tracks numbered sequentially"
+msgstr "Seçilmiş treklər ardıcıl nömrələndi"
+
+#: ../src/tag_area.c:478
+#, c-format
+msgid "Selected files tagged with genre ‘%s’"
+msgstr "Seçilmiş fayllara “%s” janrı yazıldı"
+
+#: ../src/tag_area.c:483
+msgid "Removed genre from selected files"
+msgstr "Seçilmiş fayllardan janr silindi"
+
+#: ../src/tag_area.c:508
+#, c-format
+msgid "Selected files tagged with comment ‘%s’"
+msgstr "Seçilmiş fayllara “%s” şərhi yazıldı"
+
+#: ../src/tag_area.c:513
+msgid "Removed comment from selected files"
+msgstr "Seçilmiş fayllardan şərh silindi"
+
+#: ../src/tag_area.c:531
+#, c-format
+msgid "Selected files tagged with composer ‘%s’"
+msgstr "Seçilmiş fayllara “%s” bəstəkarı yazıldı"
+
+#: ../src/tag_area.c:536
+msgid "Removed composer from selected files"
+msgstr "Seçilmiş fayllardan bəstəkar silindi"
+
+#: ../src/tag_area.c:554
+#, c-format
+msgid "Selected files tagged with original artist ‘%s’"
+msgstr "Seçilmiş fayllara “%s” orijinal ifaçısı yazıldı"
+
+#: ../src/tag_area.c:559
+msgid "Removed original artist from selected files"
+msgstr "Seçilmiş fayllardan orijinal ifaçı silindi"
+
+#: ../src/tag_area.c:577
+#, c-format
+msgid "Selected files tagged with copyright ‘%s’"
+msgstr "Seçilmiş fayllara “%s” müəllif hüququ yazıldı"
+
+#: ../src/tag_area.c:582
+msgid "Removed copyright from selected files"
+msgstr "Seçilmiş fayllardan müəllif hüququ silindi"
+
+#: ../src/tag_area.c:600
+#, c-format
+msgid "Selected files tagged with URL ‘%s’"
+msgstr "Seçilmiş fayllara “%s” URL-i yazıldı"
+
+#: ../src/tag_area.c:605
+msgid "Removed URL from selected files"
+msgstr "Seçilmiş fayllardan URL silindi"
+
+#: ../src/tag_area.c:623
+#, c-format
+msgid "Selected files tagged with encoder name ‘%s’"
+msgstr "Seçilmiş fayllara “%s” kodlayıcı adı yazıldı"
+
+#: ../src/tag_area.c:628
+msgid "Removed encoder name from selected files"
+msgstr "Seçilmiş fayllardan kodlayıcı adı silindi"
+
+#: ../src/tag_area.c:664
+msgid "Selected files tagged with images"
+msgstr "Seçilmiş fayllara şəkillər yazıldı"
+
+#: ../src/tag_area.c:668
+msgid "Removed images from selected files"
+msgstr "Seçilmiş fayllardan şəkillər silindi"
+
+#. Menu items
+#: ../src/tag_area.c:836
+msgid "Tag selected files with this field"
+msgstr "Seçilmiş fayllara bu sahəni yaz"
+
+#: ../src/tag_area.c:866
+msgid "All uppercase"
+msgstr "Hamısı böyük hərflə"
+
+#: ../src/tag_area.c:872
+msgid "All lowercase"
+msgstr "Hamısı kiçik hərflə"
+
+#: ../src/tag_area.c:878
+msgid "First letter uppercase"
+msgstr "Birinci hərf böyük"
+
+#: ../src/tag_area.c:884
+msgid "First letter uppercase of each word"
+msgstr "Hər sözün birinci hərfi böyük"
+
+#: ../src/tag_area.c:900
+msgid "Insert space before uppercase letter"
+msgstr "Böyük hərfdən əvvəl boşluq daxil et"
+
+#: ../src/tag_area.c:906
+msgid "Remove duplicate spaces or underscores"
+msgstr "Təkrarlanan boşluqları və ya alt xətləri sil"
+
+#: ../src/tag_area.c:912
+msgid "Remove all text"
+msgstr "Bütün mətni sil"
+
+#: ../src/tag_area.c:1273 ../src/tag_area.c:1366
+#, c-format
+msgid "Error parsing image data ‘%s’"
+msgstr "“%s” şəkil verilənlərini təhlil edərkən xəta"
+
+#: ../src/tag_area.c:1348
+msgid "Cannot display the image because not enough data has been read to determine how to create the image buffer"
+msgstr "Şəkli göstərmək olmur, çünki şəkil buferinin necə yaradılacağını müəyyən etmək üçün kifayət qədər verilən oxunmayıb"
+
+#: ../src/tag_area.c:1355
+msgid "Cannot display the image"
+msgstr "Şəkli göstərmək olmur"
+
+#: ../src/tag_area.c:1357
+msgid "Not enough data has been read to determine how to create the image buffer."
+msgstr "Şəkil buferinin necə yaradılacağını müəyyən etmək üçün kifayət qədər verilən oxunmayıb."
+
+#: ../src/tag_area.c:1359
+msgid "Load Image File"
+msgstr "Şəkil faylını yüklə"
+
+#: ../src/tag_area.c:1404 ../src/tag_area.c:1429
+#, c-format
+msgid "Image file not loaded ‘%s’"
+msgstr "Şəkil faylı yüklənmədi: “%s”"
+
+#: ../src/tag_area.c:1421
+#, c-format
+msgid "Cannot open file ‘%s’"
+msgstr "“%s” faylını açmaq olmur"
+
+#: ../src/tag_area.c:1425
+msgid "Image File Error"
+msgstr "Şəkil faylı xətası"
+
+#: ../src/tag_area.c:1436
+msgid "Image file loaded"
+msgstr "Şəkil faylı yükləndi"
+
+#: ../src/tag_area.c:1519
+msgid "Add Images"
+msgstr "Şəkillər əlavə et"
+
+#: ../src/tag_area.c:1529 ../src/tag_area.c:1857
+msgid "All Files"
+msgstr "Bütün fayllar"
+
+#: ../src/tag_area.c:1536 ../src/tag_area.c:1864
+msgid "PNG and JPEG"
+msgstr "PNG və JPEG"
+
+#: ../src/tag_area.c:1654
+#, c-format
+msgid "Image Properties %d/%d"
+msgstr "Şəklin xüsusiyyətləri %d/%d"
+
+#: ../src/tag_area.c:1843
+#, c-format
+msgid "Save Image %d/%d"
+msgstr "Şəkli saxla %d/%d"
+
+#: ../src/tag_area.c:1923
+#, c-format
+msgid "Image file not saved ‘%s’"
+msgstr "Şəkil faylı saxlanılmadı: “%s”"
+
+#: ../src/tag_area.c:2167
+msgid "Tag selected files with this genre"
+msgstr "Seçilmiş fayllara bu janrı yaz"
+
+#: ../src/tag_area.c:2940
+msgid "ID3 Tag"
+msgstr "ID3 teqi"
+
+#: ../src/tag_area.c:2945
+msgid "Ogg Vorbis Tag"
+msgstr "Ogg Vorbis teqi"
+
+#: ../src/tag_area.c:2950
+msgid "FLAC Vorbis Tag"
+msgstr "FLAC Vorbis teqi"
+
+#: ../src/tag_area.c:2954
+msgid "APE Tag"
+msgstr "APE teqi"
+
+#: ../src/tag_area.c:2958
+msgid "MP4/M4A/AAC Tag"
+msgstr "MP4/M4A/AAC teqi"
+
+#: ../src/tag_area.c:2963
+msgid "Wavpack Tag"
+msgstr "Wavpack teqi"
+
+#: ../src/tag_area.c:2968
+msgid "Opus Tag"
+msgstr "Opus teqi"
+
+#: ../src/tag_area.c:3226
+#, c-format
+msgid "Images (%u)"
+msgstr "Şəkillər (%u)"
+
+#: ../src/tags/ape_tag.c:90 ../src/tags/mp4_header.cc:58 ../src/tags/mp4_header.cc:67 ../src/tags/mp4_tag.cc:73 ../src/tags/mp4_tag.cc:86 ../src/tags/mp4_tag.cc:92 ../src/tags/ogg_header.c:227
+#, c-format
+msgid "Error while opening file: %s"
+msgstr "Faylı açarkən xəta: %s"
+
+#: ../src/tags/ape_tag.c:372
+msgid "Failed to write APE tag"
+msgstr "APE teqini yazmaq mümkün olmadı"
+
+#: ../src/tags/flac_header.c:85 ../src/tags/flac_tag.c:225
+msgid "Error opening FLAC file"
+msgstr "FLAC faylını açarkən xəta"
+
+#: ../src/tags/flac_header.c:182
+msgid "FLAC File"
+msgstr "FLAC faylı"
+
+#. Mode
+#. Mode
+#. mpeg4ip library seems to always return -1
+#. Mode
+#: ../src/tags/flac_header.c:195 ../src/tags/mp4_header.cc:152 ../src/tags/ogg_header.c:417 ../src/tags/opus_header.c:237 ../src/tags/wavpack_header.c:150
+msgid "Channels:"
+msgstr "Kanallar:"
+
+#: ../src/tags/flac_tag.c:761 ../src/tags/flac_tag.c:794 ../src/tags/flac_tag.c:808
+#, c-format
+msgid "Error while opening file ‘%s’ as FLAC: %s"
+msgstr "“%s” faylını FLAC kimi açarkən xəta: %s"
+
+#: ../src/tags/flac_tag.c:1108 ../src/tags/flac_tag.c:1120 ../src/tags/flac_tag.c:1140
+#, c-format
+msgid "Failed to write comments to file ‘%s’: %s"
+msgstr "Şərhləri “%s” faylına yazmaq mümkün olmadı: %s"
+
+#: ../src/tags/id3_tag.c:218
+msgid "Corrupted file"
+msgstr "Zədələnmiş fayl"
+
+#: ../src/tags/id3_tag.c:636
+#, c-format
+msgid "Removed tag of ‘%s’"
+msgstr "“%s” teqi silindi"
+
+#: ../src/tags/id3_tag.c:643 ../src/tags/id3_tag.c:727
+#, c-format
+msgid "Error while removing ID3v1 tag of ‘%s’: %s"
+msgstr "“%s” ID3v1 teqini silərkən xəta: %s"
+
+#: ../src/tags/id3_tag.c:652 ../src/tags/id3_tag.c:690
+#, c-format
+msgid "Error while removing ID3v2 tag of ‘%s’: %s"
+msgstr "“%s” ID3v2 teqini silərkən xəta: %s"
+
+#: ../src/tags/id3_tag.c:678
+#, c-format
+msgid "Error while updating ID3v2 tag of ‘%s’: %s"
+msgstr "“%s” ID3v2 teqini yeniləyərkən xəta: %s"
+
+#: ../src/tags/id3_tag.c:715
+#, c-format
+msgid "Error while updating ID3v1 tag of ‘%s’: %s"
+msgstr "“%s” ID3v1 teqini yeniləyərkən xəta: %s"
+
+#: ../src/tags/id3_tag.c:761
+msgid "Buggy id3lib"
+msgstr "Xətalı id3lib"
+
+#: ../src/tags/id3_tag.c:782
+msgid "No error reported"
+msgstr "Xəta bildirilməyib"
+
+#: ../src/tags/id3_tag.c:784
+msgid "No available memory"
+msgstr "Boş yaddaş yoxdur"
+
+#: ../src/tags/id3_tag.c:786
+msgid "No data to parse"
+msgstr "Təhlil ediləcək verilən yoxdur"
+
+#: ../src/tags/id3_tag.c:788
+msgid "Improperly formatted data"
+msgstr "Yanlış formatlanmış verilənlər"
+
+#: ../src/tags/id3_tag.c:790
+msgid "No buffer to write to"
+msgstr "Yazılacaq bufer yoxdur"
+
+#: ../src/tags/id3_tag.c:792
+msgid "Buffer is too small"
+msgstr "Bufer çox kiçikdir"
+
+#: ../src/tags/id3_tag.c:794
+msgid "Invalid frame ID"
+msgstr "Yararsız freym identifikatoru"
+
+#: ../src/tags/id3_tag.c:796
+msgid "Requested field not found"
+msgstr "Tələb olunan sahə tapılmadı"
+
+#: ../src/tags/id3_tag.c:798
+msgid "Unknown field type"
+msgstr "Naməlum sahə növü"
+
+#: ../src/tags/id3_tag.c:800
+msgid "Tag is already attached to a file"
+msgstr "Teq artıq fayla bağlanıb"
+
+#: ../src/tags/id3_tag.c:802
+msgid "Invalid tag version"
+msgstr "Yararsız teq versiyası"
+
+#: ../src/tags/id3_tag.c:804
+msgid "No file to parse"
+msgstr "Təhlil ediləcək fayl yoxdur"
+
+#: ../src/tags/id3_tag.c:806
+msgid "Attempting to write to a read-only file"
+msgstr "Yalnız oxunan fayla yazmağa cəhd"
+
+#: ../src/tags/id3_tag.c:808
+msgid "Error in compression/uncompression"
+msgstr "Sıxışdırma/açma xətası"
+
+#: ../src/tags/id3_tag.c:810
+msgid "Unknown error message"
+msgstr "Naməlum xəta mesajı"
+
+#: ../src/tags/id3_tag.c:1554
+msgid "Error while creating temporary file"
+msgstr "Müvəqqəti fayl yaradarkən xəta"
+
+#: ../src/tags/id3v24_tag.c:135 ../src/tags/id3v24_tag.c:190 ../src/tags/id3v24_tag.c:228 ../src/tags/id3v24_tag.c:238 ../src/tags/id3v24_tag.c:247 ../src/tags/id3v24_tag.c:973 ../src/tags/id3v24_tag.c:981 ../src/tags/id3v24_tag.c:988 ../src/tags/id3v24_tag.c:1014 ../src/tags/id3v24_tag.c:1054 ../src/tags/mp4_tag.cc:102 ../src/tags/ogg_header.c:277
+msgid "Error reading tags from file"
+msgstr "Fayldan teqləri oxuyarkən xəta"
+
+#: ../src/tags/monkeyaudio_header.c:69
+msgid "Monkey's Audio File"
+msgstr "Monkey's Audio faylı"
+
+#. Mode changed to profile name
+#: ../src/tags/monkeyaudio_header.c:72 ../src/tags/musepack_header.c:73
+msgid "Profile:"
+msgstr "Profil:"
+
+#: ../src/tags/mp4_header.cc:68 ../src/tags/mp4_tag.cc:93 ../src/tags/mp4_tag.cc:321
+msgid "MP4 format invalid"
+msgstr "Yararsız MP4 formatı"
+
+#: ../src/tags/mp4_header.cc:77
+msgid "Error reading properties from file"
+msgstr "Fayldan xüsusiyyətləri oxuyarkən xəta"
+
+#: ../src/tags/mp4_header.cc:131
+msgid "MP4/AAC File"
+msgstr "MP4/AAC faylı"
+
+#: ../src/tags/mp4_header.cc:140 ../src/tags/mpeg_header.c:270
+#, c-format
+msgid "~%d kb/s"
+msgstr "~%d kb/s"
+
+#: ../src/tags/mp4_tag.cc:298 ../src/tags/mp4_tag.cc:314 ../src/tags/mp4_tag.cc:320
+#, c-format
+msgid "Error while opening file ‘%s’: %s"
+msgstr "“%s” faylını açarkən xəta: %s"
+
+#: ../src/tags/mp4_tag.cc:331
+#, c-format
+msgid "Error reading tags from file ‘%s’"
+msgstr "“%s” faylından teqləri oxuyarkən xəta"
+
+#: ../src/tags/mpeg_header.c:51
+msgid "Stereo"
+msgstr "Stereo"
+
+#: ../src/tags/mpeg_header.c:52
+msgid "Joint stereo"
+msgstr "Birləşik stereo"
+
+#: ../src/tags/mpeg_header.c:53
+msgid "Dual channel"
+msgstr "İki kanal"
+
+#: ../src/tags/mpeg_header.c:54
+msgid "Single channel"
+msgstr "Bir kanal"
+
+#: ../src/tags/mpeg_header.c:238
+msgid "MP3 File"
+msgstr "MP3 faylı"
+
+#: ../src/tags/mpeg_header.c:242
+msgid "MP2 File"
+msgstr "MP2 faylı"
+
+#. MPEG, Layer versions
+#: ../src/tags/mpeg_header.c:250
+msgid "MPEG"
+msgstr "MPEG"
+
+#: ../src/tags/musepack_header.c:70
+msgid "MusePack File"
+msgstr "MusePack faylı"
+
+#: ../src/tags/ogg_header.c:243
+msgid "The specified bitstream does not exist or the file has been initialized improperly"
+msgstr "Göstərilən bit axını mövcud deyil və ya fayl düzgün hazırlanmayıb"
+
+#: ../src/tags/ogg_header.c:262
+msgid "Read from media returned an error"
+msgstr "Daşıyıcıdan oxuma xəta qaytardı"
+
+#: ../src/tags/ogg_header.c:265
+msgid "Bitstream is not Vorbis data"
+msgstr "Bit axını Vorbis verilənləri deyil"
+
+#: ../src/tags/ogg_header.c:268
+msgid "Vorbis version mismatch"
+msgstr "Vorbis versiyası uyğun gəlmir"
+
+#: ../src/tags/ogg_header.c:271
+msgid "Invalid Vorbis bitstream header"
+msgstr "Yararsız Vorbis bit axını başlığı"
+
+#: ../src/tags/ogg_header.c:274
+msgid "Internal logic fault, indicates a bug or heap/stack corruption"
+msgstr "Daxili məntiq xətası, proqram xətasını və ya yığın/stek zədələnməsini göstərir"
+
+#: ../src/tags/ogg_header.c:325
+#, c-format
+msgid "Failed to open file as Vorbis: %s"
+msgstr "Faylı Vorbis kimi açmaq mümkün olmadı: %s"
+
+#: ../src/tags/ogg_header.c:387
+msgid "Ogg Vorbis File"
+msgstr "Ogg Vorbis faylı"
+
+#: ../src/tags/ogg_header.c:391
+msgid "Speex File"
+msgstr "Speex faylı"
+
+#: ../src/tags/opus_header.c:224
+msgid "Opus File"
+msgstr "Opus faylı"
+
+#: ../src/tags/wavpack_header.c:137
+msgid "Wavpack File"
+msgstr "Wavpack faylı"
